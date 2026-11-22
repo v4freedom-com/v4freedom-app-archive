@@ -1,203 +1,452 @@
 {
   "schema": 2,
-  "generated_at": "2026-10-30T08:06:49.427561577Z",
+  "generated_at": "2026-11-22T18:36:33.073240817Z",
   "platforms": {
     "android": {
-      "latest_build": 273,
-      "latest_version": "4.0.10",
+      "latest_build": 328,
+      "latest_version": "4.2.0",
       "min_supported_build": 273,
       "rollout_percent": 100,
       "store_url": "https://play.google.com/store/apps/details?id=com.cilix.v4freedom",
       "direct_url": "https://media.githubusercontent.com/media/v4freedom-com/v4freedom-app-archive/refs/heads/main/v4freedom.apk",
       "notes": {
-        "en": {
-          "title": "v4freedom v4 released",
+        "ar": {
+          "title": "v4freedom v4.2.0 - أكثر من 25 بروتوكول مدعوم",
           "features": [
-            "New design with dark and light themes",
-            "Encrypted cloud storage for your configs",
-            "Automatic config sync across all your devices",
-            "Smart personal server setup",
-            "Premium VPN plans",
-            "Smarter auto-connect to the best server",
-            "Referral and loyalty program",
-            "Email, Telegram and push notifications",
-            ".v4f file import and per-server usage details",
-            "DoH settings, plus SSH and memory fixes"
+            "تشغيل أو إيقاف VPN من Quick Settings على أندرويد.",
+            "أضفنا DNS tunnels وAmneziaWG وGooseRelay وTor، مع توسيع دعم Xray وsing-box ليشمل VLESS Encryption وXHTTP وXDRIVE وHysteria وTUIC وAnyTLS وOpenVPN وOpenConnect.",
+            "استيراد ملفات SlipNet dnstt وملفات Aether WARP MASQUE.",
+            "اختبارات التنزيل تستخدم حد الوقت المُكوَّن لديك (Http Download Timeout).",
+            "تحسين اختبار السرعة وعملية الاتصال بأسرع VPN.",
+            "إضافة إعداد من رابط URL وملف.",
+            "قبول التكوينات بدون خادم."
+          ]
+        },
+        "de": {
+          "title": "v4freedom v4.2.0 - 25+ unterstützte Protokolle",
+          "features": [
+            "VPN über die Android-Schnelleinstellungen ein- und ausschalten.",
+            "DNS-Tunnel, AmneziaWG, GooseRelay und Tor hinzugefügt; erweiterte Unterstützung für Xray und sing-box, einschließlich VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN und OpenConnect.",
+            "SlipNet dnstt- und Aether WARP MASQUE-Profile importieren.",
+            "Download-Tests nutzen dein konfiguriertes Zeitlimit.",
+            "Verbesserter Speed-Test und bessere Verbindung zum schnellsten VPN.",
+            "Konfiguration per URL und Datei hinzufügen.",
+            "Serverlose Konfiguration akzeptieren."
+          ]
+        },
+        "en": {
+          "title": "v4freedom v4.2.0 - 25+ supported protocols",
+          "features": [
+            "Turn the VPN on or off from Android Quick Settings.",
+            "Added DNS tunnels, AmneziaWG, GooseRelay, and Tor, plus expanded Xray and sing-box support including VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN, and OpenConnect.",
+            "Import SlipNet dnstt and Aether WARP MASQUE profiles.",
+            "Download tests use your configured time limit.",
+            "Improve speed test and connecting to the fastest VPN",
+            "Add config from URL and file",
+            "Accept serverless config"
           ]
         },
         "fa": {
-          "title": "v4freedom ورژن ۴ منتشر شد.",
+          "title": "v4freedom v4.2.0 - بیش از 25 پروتکل پشتیبانی‌شده",
           "features": [
-            "طراحی جدید با تم دارک و لایت",
-            "ذخیره‌سازی ابری رمزنگاری‌شده کانفیگ‌ها",
-            "همگام‌سازی خودکار کانکشن‌ها بین همه دستگاه‌ها",
-            "راه‌اندازی هوشمند سرور شخصی",
-            "پلن‌های Premium VPN",
-            "اتصال خودکار هوشمندتر به بهترین سرور",
-            "برنامه رفرال و وفاداری",
-            "اطلاع‌رسانی با ایمیل، تلگرام و نوتیفیکیشن",
-            "ایمپورت فایل v4f و جزئیات مصرف هر سرور",
-            "تنظیمات DoH و رفع مشکل SSH و حافظه"
+            "روشن و خاموش کردن VPN از کاشی Quick Settings در اندروید.",
+            "افزودن تونل‌های DNS، AmneziaWG، GooseRelay و Tor، و گسترش پشتیبانی Xray و sing-box شامل VLESS Encryption، XHTTP، XDRIVE، Hysteria، TUIC، AnyTLS، OpenVPN و OpenConnect.",
+            "وارد کردن پروفایل‌های SlipNet dnstt و Aether WARP MASQUE.",
+            "تست‌های دانلود از محدودیت زمانی‌ای که شما تنظیم کرده‌اید استفاده می‌کنند.",
+            "بهبود تست سرعت و اتصال به سریع‌ترین VPN.",
+            "افزودن کانفیگ از طریق URL و فایل.",
+            "پذیرش کانفیگ‌های بدون‌سرور"
+          ]
+        },
+        "ru": {
+          "title": "v4freedom v4.2.0 — 25+ поддерживаемых протоколов",
+          "features": [
+            "Включать и выключать VPN прямо из панели быстрых настроек Android.",
+            "Добавлены DNS-туннели, AmneziaWG, GooseRelay и Tor; расширена поддержка Xray и sing-box, включая VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN и OpenConnect.",
+            "Импорт профилей SlipNet dnstt и Aether WARP MASQUE.",
+            "Тесты загрузки теперь используют ваш настроенный лимит времени.",
+            "Улучшен тест скорости и выбор самого быстрого VPN.",
+            "Добавлена возможность добавлять конфигурацию по URL и из файла.",
+            "Поддержка безсерверных конфигураций."
+          ]
+        },
+        "tr": {
+          "title": "v4freedom v4.2.0 - 25+ desteklenen protokol",
+          "features": [
+            "Android Hızlı Ayarlar'dan VPN'i açıp kapatın.",
+            "DNS tünelleri, AmneziaWG, GooseRelay ve Tor eklendi; ayrıca Xray ve sing-box desteği VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN ve OpenConnect dahil genişletildi.",
+            "SlipNet dnstt ve Aether WARP MASQUE profillerini içe aktarın.",
+            "İndirme testleri, yapılandırdığınız zaman sınırını kullanır.",
+            "Hız testi ve en hızlı VPN'e bağlanma iyileştirildi.",
+            "URL ve dosyadan yapılandırma ekle.",
+            "Sunucusuz yapılandırmaları kabul et."
+          ]
+        },
+        "zh": {
+          "title": "v4freedom v4.2.0 - 支持 25+ 协议",
+          "features": [
+            "可从 Android 快速设置 一键开启或关闭 VPN。",
+            "新增 DNS 隧道、AmneziaWG、GooseRelay 和 Tor，并扩展对 Xray 与 sing-box 的支持，包含 VLESS Encryption、XHTTP、XDRIVE、Hysteria、TUIC、AnyTLS、OpenVPN 和 OpenConnect。",
+            "导入 SlipNet dnstt 与 Aether WARP MASQUE 配置文件。",
+            "下载测速遵循您已配置的时间限制。",
+            "改进速度测试并提升连接到最快 VPN 的体验。",
+            "支持从 URL 和文件添加配置。",
+            "接受无服务器（serverless）配置。"
           ]
         }
       }
     },
     "ios": {
-      "latest_build": 271,
-      "latest_version": "4.0.8",
+      "latest_build": 328,
+      "latest_version": "4.2.0",
       "min_supported_build": 271,
       "rollout_percent": 100,
       "store_url": "https://apps.apple.com/app/v4freedom/id6748381720",
       "direct_url": "https://v4f.me/appstore",
       "notes": {
-        "en": {
-          "title": "v4freedom v4 released",
+        "ar": {
+          "title": "v4freedom v4.2.0 - أكثر من 25 بروتوكول مدعوم",
           "features": [
-            "New design with dark and light themes",
-            "Encrypted cloud storage for your configs",
-            "Automatic config sync across all your devices",
-            "Smart personal server setup",
-            "Premium VPN plans",
-            "Smarter auto-connect to the best server",
-            "Referral and loyalty program",
-            "Email, Telegram and push notifications",
-            ".v4f file import and per-server usage details",
-            "DoH settings, plus SSH and memory fixes"
+            "تشغيل أو إيقاف VPN من Quick Settings على iOS.",
+            "أضفنا DNS tunnels وAmneziaWG وGooseRelay وTor، مع توسيع دعم Xray وsing-box ليشمل VLESS Encryption وXHTTP وXDRIVE وHysteria وTUIC وAnyTLS وOpenVPN وOpenConnect.",
+            "استيراد ملفات SlipNet dnstt وملفات Aether WARP MASQUE.",
+            "اختبارات التنزيل تستخدم حد الوقت المُكوَّن لديك (Http Download Timeout).",
+            "تحسين اختبار السرعة وعملية الاتصال بأسرع VPN.",
+            "إضافة إعداد من رابط URL وملف.",
+            "قبول التكوينات بدون خادم."
+          ]
+        },
+        "de": {
+          "title": "v4freedom v4.2.0 - 25+ unterstützte Protokolle",
+          "features": [
+            "VPN über die iOS-Schnelleinstellungen ein- und ausschalten.",
+            "DNS-Tunnel, AmneziaWG, GooseRelay und Tor hinzugefügt; erweiterte Unterstützung für Xray und sing-box, einschließlich VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN und OpenConnect.",
+            "SlipNet dnstt- und Aether WARP MASQUE-Profile importieren.",
+            "Download-Tests nutzen dein konfiguriertes Zeitlimit.",
+            "Verbesserter Speed-Test und bessere Verbindung zum schnellsten VPN.",
+            "Konfiguration per URL und Datei hinzufügen.",
+            "Serverlose Konfiguration akzeptieren."
+          ]
+        },
+        "en": {
+          "title": "v4freedom v4.2.0 - 25+ supported protocols",
+          "features": [
+            "Turn the VPN on or off from iOS Quick Settings.",
+            "Added DNS tunnels, AmneziaWG, GooseRelay, and Tor, plus expanded Xray and sing-box support including VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN, and OpenConnect.",
+            "Import SlipNet dnstt and Aether WARP MASQUE profiles.",
+            "Download tests use your configured time limit.",
+            "Improve speed test and connecting to the fastest VPN",
+            "Add config from URL and file",
+            "Accept serverless config"
           ]
         },
         "fa": {
-          "title": "v4freedom ورژن ۴ منتشر شد.",
+          "title": "v4freedom v4.2.0 - بیش از 25 پروتکل پشتیبانی‌شده",
           "features": [
-            "طراحی جدید با تم دارک و لایت",
-            "ذخیره‌سازی ابری رمزنگاری‌شده کانفیگ‌ها",
-            "همگام‌سازی خودکار کانکشن‌ها بین همه دستگاه‌ها",
-            "راه‌اندازی هوشمند سرور شخصی",
-            "پلن‌های Premium VPN",
-            "اتصال خودکار هوشمندتر به بهترین سرور",
-            "برنامه رفرال و وفاداری",
-            "اطلاع‌رسانی با ایمیل، تلگرام و نوتیفیکیشن",
-            "ایمپورت فایل v4f و جزئیات مصرف هر سرور",
-            "تنظیمات DoH و رفع مشکل SSH و حافظه"
+            "روشن و خاموش کردن VPN از کاشی Quick Settings در iOS.",
+            "افزودن تونل‌های DNS، AmneziaWG، GooseRelay و Tor، و گسترش پشتیبانی Xray و sing-box شامل VLESS Encryption، XHTTP، XDRIVE، Hysteria، TUIC، AnyTLS، OpenVPN و OpenConnect.",
+            "وارد کردن پروفایل‌های SlipNet dnstt و Aether WARP MASQUE.",
+            "تست‌های دانلود از محدودیت زمانی‌ای که شما تنظیم کرده‌اید استفاده می‌کنند.",
+            "بهبود تست سرعت و اتصال به سریع‌ترین VPN.",
+            "افزودن کانفیگ از طریق URL و فایل.",
+            "پذیرش کانفیگ‌های بدون‌سرور"
+          ]
+        },
+        "ru": {
+          "title": "v4freedom v4.2.0 — 25+ поддерживаемых протоколов",
+          "features": [
+            "Включать и выключать VPN прямо из панели быстрых настроек iOS.",
+            "Добавлены DNS-туннели, AmneziaWG, GooseRelay и Tor; расширена поддержка Xray и sing-box, включая VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN и OpenConnect.",
+            "Импорт профилей SlipNet dnstt и Aether WARP MASQUE.",
+            "Тесты загрузки теперь используют ваш настроенный лимит времени.",
+            "Улучшен тест скорости и выбор самого быстрого VPN.",
+            "Добавлена возможность добавлять конфигурацию по URL и из файла.",
+            "Поддержка безсерверных конфигураций."
+          ]
+        },
+        "tr": {
+          "title": "v4freedom v4.2.0 - 25+ desteklenen protokol",
+          "features": [
+            "iOS Hızlı Ayarlar'dan VPN'i açıp kapatın.",
+            "DNS tünelleri, AmneziaWG, GooseRelay ve Tor eklendi; ayrıca Xray ve sing-box desteği VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN ve OpenConnect dahil genişletildi.",
+            "SlipNet dnstt ve Aether WARP MASQUE profillerini içe aktarın.",
+            "İndirme testleri, yapılandırdığınız zaman sınırını kullanır.",
+            "Hız testi ve en hızlı VPN'e bağlanma iyileştirildi.",
+            "URL ve dosyadan yapılandırma ekle.",
+            "Sunucusuz yapılandırmaları kabul et."
+          ]
+        },
+        "zh": {
+          "title": "v4freedom v4.2.0 - 支持 25+ 协议",
+          "features": [
+            "可在 iOS 快速设置 (Quick Settings) 中一键开启或关闭 VPN。",
+            "新增支持 DNS 隧道、AmneziaWG、GooseRelay 和 Tor，并扩展 Xray 与 sing-box 支持，包括 VLESS Encryption、XHTTP、XDRIVE、Hysteria、TUIC、AnyTLS、OpenVPN 和 OpenConnect。",
+            "支持导入 SlipNet dnstt 和 Aether WARP 的 MASQUE 配置文件。",
+            "下载测试现在使用您在设置中配置的时间限制。",
+            "改进速度测试并优化连接到最快 VPN 的流程。",
+            "新增从 URL 和文件添加配置的功能。",
+            "接受无服务器（serverless）配置。"
           ]
         }
       }
     },
     "linux": {
-      "latest_build": 269,
-      "latest_version": "4.0.6",
+      "latest_build": 328,
+      "latest_version": "4.2.0",
       "min_supported_build": 269,
       "rollout_percent": 100,
       "store_url": "https://snapcraft.io/v4freedom",
-      "direct_url": "https://github.com/v4freedom-com/v4freedom-app-archive",
+      "direct_url": "https://github.com/v4freedom-com/v4freedom-app-archive/raw/refs/heads/main/v4freedom_amd64.deb",
       "notes": {
-        "en": {
-          "title": "v4freedom v4 released",
+        "ar": {
+          "title": "v4freedom v4.2.0 - أكثر من 25 بروتوكول مدعوم",
           "features": [
-            "New design with dark and light themes",
-            "Encrypted cloud storage for your configs",
-            "Automatic config sync across all your devices",
-            "Smart personal server setup",
-            "Premium VPN plans",
-            "Smarter auto-connect to the best server",
-            "Referral and loyalty program",
-            "Email, Telegram and push notifications",
-            ".v4f file import and per-server usage details",
-            "DoH settings, plus SSH and memory fixes"
+            "أضفنا DNS tunnels وAmneziaWG وGooseRelay وTor، مع توسيع دعم Xray وsing-box ليشمل VLESS Encryption وXHTTP وXDRIVE وHysteria وTUIC وAnyTLS وOpenVPN وOpenConnect.",
+            "استيراد ملفات SlipNet dnstt وملفات Aether WARP MASQUE.",
+            "اختبارات التنزيل تستخدم حد الوقت المُكوَّن لديك (Http Download Timeout).",
+            "تحسين اختبار السرعة وعملية الاتصال بأسرع VPN.",
+            "إضافة إعداد من رابط URL وملف.",
+            "قبول التكوينات بدون خادم."
+          ]
+        },
+        "de": {
+          "title": "v4freedom v4.2.0 - 25+ unterstützte Protokolle",
+          "features": [
+            "DNS-Tunnel, AmneziaWG, GooseRelay und Tor hinzugefügt; erweiterte Unterstützung für Xray und sing-box, einschließlich VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN und OpenConnect.",
+            "SlipNet dnstt- und Aether WARP MASQUE-Profile importieren.",
+            "Download-Tests nutzen dein konfiguriertes Zeitlimit.",
+            "Verbesserter Speed-Test und bessere Verbindung zum schnellsten VPN.",
+            "Konfiguration per URL und Datei hinzufügen.",
+            "Serverlose Konfiguration akzeptieren."
+          ]
+        },
+        "en": {
+          "title": "v4freedom v4.2.0 - 25+ supported protocols",
+          "features": [
+            "Added DNS tunnels, AmneziaWG, GooseRelay, and Tor, plus expanded Xray and sing-box support including VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN, and OpenConnect.",
+            "Import SlipNet dnstt and Aether WARP MASQUE profiles.",
+            "Download tests use your configured time limit.",
+            "Improve speed test and connecting to the fastest VPN",
+            "Add config from URL and file",
+            "Accept serverless config"
           ]
         },
         "fa": {
-          "title": "v4freedom ورژن ۴ منتشر شد.",
+          "title": "v4freedom v4.2.0 - بیش از 25 پروتکل پشتیبانی‌شده",
           "features": [
-            "طراحی جدید با تم دارک و لایت",
-            "ذخیره‌سازی ابری رمزنگاری‌شده کانفیگ‌ها",
-            "همگام‌سازی خودکار کانکشن‌ها بین همه دستگاه‌ها",
-            "راه‌اندازی هوشمند سرور شخصی",
-            "پلن‌های Premium VPN",
-            "اتصال خودکار هوشمندتر به بهترین سرور",
-            "برنامه رفرال و وفاداری",
-            "اطلاع‌رسانی با ایمیل، تلگرام و نوتیفیکیشن",
-            "ایمپورت فایل v4f و جزئیات مصرف هر سرور",
-            "تنظیمات DoH و رفع مشکل SSH و حافظه"
+            "افزودن تونل‌های DNS، AmneziaWG، GooseRelay و Tor، و گسترش پشتیبانی Xray و sing-box شامل VLESS Encryption، XHTTP، XDRIVE، Hysteria، TUIC، AnyTLS، OpenVPN و OpenConnect.",
+            "وارد کردن پروفایل‌های SlipNet dnstt و Aether WARP MASQUE.",
+            "تست‌های دانلود از محدودیت زمانی‌ای که شما تنظیم کرده‌اید استفاده می‌کنند.",
+            "بهبود تست سرعت و اتصال به سریع‌ترین VPN.",
+            "افزودن کانفیگ از طریق URL و فایل.",
+            "پذیرش کانفیگ‌های بدون‌سرور"
+          ]
+        },
+        "ru": {
+          "title": "v4freedom v4.2.0 — 25+ поддерживаемых протоколов",
+          "features": [
+            "Добавлены DNS-туннели, AmneziaWG, GooseRelay и Tor; расширена поддержка Xray и sing-box, включая VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN и OpenConnect.",
+            "Импорт профилей SlipNet dnstt и Aether WARP MASQUE.",
+            "Тесты загрузки теперь используют ваш настроенный лимит времени.",
+            "Улучшен тест скорости и выбор самого быстрого VPN.",
+            "Добавлена возможность добавлять конфигурацию по URL и из файла.",
+            "Поддержка безсерверных конфигураций."
+          ]
+        },
+        "tr": {
+          "title": "v4freedom v4.2.0 - 25+ desteklenen protokol",
+          "features": [
+            "DNS tünelleri, AmneziaWG, GooseRelay ve Tor eklendi; ayrıca Xray ve sing-box desteği VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN ve OpenConnect dahil genişletildi.",
+            "SlipNet dnstt ve Aether WARP MASQUE profillerini içe aktarın.",
+            "İndirme testleri, yapılandırdığınız zaman sınırını kullanır.",
+            "Hız testi ve en hızlı VPN'e bağlanma iyileştirildi.",
+            "URL ve dosyadan yapılandırma ekle.",
+            "Sunucusuz yapılandırmaları kabul et."
+          ]
+        },
+        "zh": {
+          "title": "v4freedom v4.2.0 - 支持 25+ 协议",
+          "features": [
+            "新增 DNS 隧道、AmneziaWG、GooseRelay 和 Tor，并扩展对 Xray 与 sing-box 的支持，包含 VLESS Encryption、XHTTP、XDRIVE、Hysteria、TUIC、AnyTLS、OpenVPN 和 OpenConnect。",
+            "导入 SlipNet dnstt 与 Aether WARP MASQUE 配置文件。",
+            "下载测速遵循您已配置的时间限制。",
+            "改进速度测试并提升连接到最快 VPN 的体验。",
+            "支持从 URL 和文件添加配置。",
+            "接受无服务器（serverless）配置。"
           ]
         }
       }
     },
     "macos": {
-      "latest_build": 267,
-      "latest_version": "4.0.4",
+      "latest_build": 310,
+      "latest_version": "4.1.11",
       "min_supported_build": 267,
       "rollout_percent": 100,
       "store_url": "https://apps.apple.com/app/v4freedom/id6748381720",
-      "direct_url": "https://v4f.me/appstore",
+      "direct_url": "https://github.com/v4freedom-com/v4freedom-app-archive/raw/refs/heads/main/v4freedom.pkg",
       "notes": {
-        "en": {
-          "title": "v4freedom v4 released",
+        "ar": {
+          "title": "v4freedom v4.2.0 - أكثر من 25 بروتوكول مدعوم",
           "features": [
-            "New design with dark and light themes",
-            "Encrypted cloud storage for your configs",
-            "Automatic config sync across all your devices",
-            "Smart personal server setup",
-            "Premium VPN plans",
-            "Smarter auto-connect to the best server",
-            "Referral and loyalty program",
-            "Email, Telegram and push notifications",
-            ".v4f file import and per-server usage details",
-            "DoH settings, plus SSH and memory fixes"
+            "أضفنا DNS tunnels وAmneziaWG وGooseRelay وTor، مع توسيع دعم Xray وsing-box ليشمل VLESS Encryption وXHTTP وXDRIVE وHysteria وTUIC وAnyTLS وOpenVPN وOpenConnect.",
+            "استيراد ملفات SlipNet dnstt وملفات Aether WARP MASQUE.",
+            "اختبارات التنزيل تستخدم حد الوقت المُكوَّن لديك (Http Download Timeout).",
+            "تحسين اختبار السرعة وعملية الاتصال بأسرع VPN.",
+            "إضافة إعداد من رابط URL وملف.",
+            "قبول التكوينات بدون خادم."
+          ]
+        },
+        "de": {
+          "title": "v4freedom v4.2.0 - 25+ unterstützte Protokolle",
+          "features": [
+            "DNS-Tunnel, AmneziaWG, GooseRelay und Tor hinzugefügt; erweiterte Unterstützung für Xray und sing-box, einschließlich VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN und OpenConnect.",
+            "SlipNet dnstt- und Aether WARP MASQUE-Profile importieren.",
+            "Download-Tests nutzen dein konfiguriertes Zeitlimit.",
+            "Verbesserter Speed-Test und bessere Verbindung zum schnellsten VPN.",
+            "Konfiguration per URL und Datei hinzufügen.",
+            "Serverlose Konfiguration akzeptieren."
+          ]
+        },
+        "en": {
+          "title": "v4freedom v4.2.0 - 25+ supported protocols",
+          "features": [
+            "Added DNS tunnels, AmneziaWG, GooseRelay, and Tor, plus expanded Xray and sing-box support including VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN, and OpenConnect.",
+            "Import SlipNet dnstt and Aether WARP MASQUE profiles.",
+            "Download tests use your configured time limit.",
+            "Improve speed test and connecting to the fastest VPN",
+            "Add config from URL and file",
+            "Accept serverless config"
           ]
         },
         "fa": {
-          "title": "v4freedom ورژن ۴ منتشر شد.",
+          "title": "v4freedom v4.2.0 - بیش از 25 پروتکل پشتیبانی‌شده",
           "features": [
-            "طراحی جدید با تم دارک و لایت",
-            "ذخیره‌سازی ابری رمزنگاری‌شده کانفیگ‌ها",
-            "همگام‌سازی خودکار کانکشن‌ها بین همه دستگاه‌ها",
-            "راه‌اندازی هوشمند سرور شخصی",
-            "پلن‌های Premium VPN",
-            "اتصال خودکار هوشمندتر به بهترین سرور",
-            "برنامه رفرال و وفاداری",
-            "اطلاع‌رسانی با ایمیل، تلگرام و نوتیفیکیشن",
-            "ایمپورت فایل v4f و جزئیات مصرف هر سرور",
-            "تنظیمات DoH و رفع مشکل SSH و حافظه"
+            "افزودن تونل‌های DNS، AmneziaWG، GooseRelay و Tor، و گسترش پشتیبانی Xray و sing-box شامل VLESS Encryption، XHTTP، XDRIVE، Hysteria، TUIC، AnyTLS، OpenVPN و OpenConnect.",
+            "وارد کردن پروفایل‌های SlipNet dnstt و Aether WARP MASQUE.",
+            "تست‌های دانلود از محدودیت زمانی‌ای که شما تنظیم کرده‌اید استفاده می‌کنند.",
+            "بهبود تست سرعت و اتصال به سریع‌ترین VPN.",
+            "افزودن کانفیگ از طریق URL و فایل.",
+            "پذیرش کانفیگ‌های بدون‌سرور"
+          ]
+        },
+        "ru": {
+          "title": "v4freedom v4.2.0 — 25+ поддерживаемых протоколов",
+          "features": [
+            "Добавлены DNS-туннели, AmneziaWG, GooseRelay и Tor; расширена поддержка Xray и sing-box, включая VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN и OpenConnect.",
+            "Импорт профилей SlipNet dnstt и Aether WARP MASQUE.",
+            "Тесты загрузки теперь используют ваш настроенный лимит времени.",
+            "Улучшен тест скорости и выбор самого быстрого VPN.",
+            "Добавлена возможность добавлять конфигурацию по URL и из файла.",
+            "Поддержка безсерверных конфигураций."
+          ]
+        },
+        "tr": {
+          "title": "v4freedom v4.2.0 - 25+ desteklenen protokol",
+          "features": [
+            "DNS tünelleri, AmneziaWG, GooseRelay ve Tor eklendi; ayrıca Xray ve sing-box desteği VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN ve OpenConnect dahil genişletildi.",
+            "SlipNet dnstt ve Aether WARP MASQUE profillerini içe aktarın.",
+            "İndirme testleri, yapılandırdığınız zaman sınırını kullanır.",
+            "Hız testi ve en hızlı VPN'e bağlanma iyileştirildi.",
+            "URL ve dosyadan yapılandırma ekle.",
+            "Sunucusuz yapılandırmaları kabul et."
+          ]
+        },
+        "zh": {
+          "title": "v4freedom v4.2.0 - 支持 25+ 协议",
+          "features": [
+            "新增 DNS 隧道、AmneziaWG、GooseRelay 和 Tor，并扩展对 Xray 与 sing-box 的支持，包含 VLESS Encryption、XHTTP、XDRIVE、Hysteria、TUIC、AnyTLS、OpenVPN 和 OpenConnect。",
+            "导入 SlipNet dnstt 与 Aether WARP MASQUE 配置文件。",
+            "下载测速遵循您已配置的时间限制。",
+            "改进速度测试并提升连接到最快 VPN 的体验。",
+            "支持从 URL 和文件添加配置。",
+            "接受无服务器（serverless）配置。"
           ]
         }
       }
     },
     "windows": {
-      "latest_build": 273,
-      "latest_version": "4.0.10",
+      "latest_build": 328,
+      "latest_version": "4.2.0",
       "min_supported_build": 273,
       "rollout_percent": 100,
       "store_url": "https://apps.microsoft.com/store/detail/v4freedom/9N39W0CHLGB9",
       "direct_url": "https://raw.githubusercontent.com/v4freedom-com/v4freedom-app-archive/refs/heads/main/v4freedom.exe",
       "notes": {
-        "en": {
-          "title": "v4freedom v4 released",
+        "ar": {
+          "title": "v4freedom v4.2.0 - أكثر من 25 بروتوكول مدعوم",
           "features": [
-            "New design with dark and light themes",
-            "Encrypted cloud storage for your configs",
-            "Automatic config sync across all your devices",
-            "Smart personal server setup",
-            "Premium VPN plans",
-            "Smarter auto-connect to the best server",
-            "Referral and loyalty program",
-            "Email, Telegram and push notifications",
-            ".v4f file import and per-server usage details",
-            "DoH settings, plus SSH and memory fixes"
+            "أضفنا DNS tunnels وAmneziaWG وGooseRelay وTor، مع توسيع دعم Xray وsing-box ليشمل VLESS Encryption وXHTTP وXDRIVE وHysteria وTUIC وAnyTLS وOpenVPN وOpenConnect.",
+            "استيراد ملفات SlipNet dnstt وملفات Aether WARP MASQUE.",
+            "اختبارات التنزيل تستخدم حد الوقت المُكوَّن لديك (Http Download Timeout).",
+            "تحسين اختبار السرعة وعملية الاتصال بأسرع VPN.",
+            "إضافة إعداد من رابط URL وملف.",
+            "قبول التكوينات بدون خادم."
+          ]
+        },
+        "de": {
+          "title": "v4freedom v4.2.0 - 25+ unterstützte Protokolle",
+          "features": [
+            "DNS-Tunnel, AmneziaWG, GooseRelay und Tor hinzugefügt; erweiterte Unterstützung für Xray und sing-box, einschließlich VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN und OpenConnect.",
+            "SlipNet dnstt- und Aether WARP MASQUE-Profile importieren.",
+            "Download-Tests nutzen dein konfiguriertes Zeitlimit.",
+            "Verbesserter Speed-Test und bessere Verbindung zum schnellsten VPN.",
+            "Konfiguration per URL und Datei hinzufügen.",
+            "Serverlose Konfiguration akzeptieren."
+          ]
+        },
+        "en": {
+          "title": "v4freedom v4.2.0 - 25+ supported protocols",
+          "features": [
+            "Added DNS tunnels, AmneziaWG, GooseRelay, and Tor, plus expanded Xray and sing-box support including VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN, and OpenConnect.",
+            "Import SlipNet dnstt and Aether WARP MASQUE profiles.",
+            "Download tests use your configured time limit.",
+            "Improve speed test and connecting to the fastest VPN",
+            "Add config from URL and file",
+            "Accept serverless config"
           ]
         },
         "fa": {
-          "title": "v4freedom ورژن ۴ منتشر شد.",
+          "title": "v4freedom v4.2.0 - بیش از 25 پروتکل پشتیبانی‌شده",
           "features": [
-            "طراحی جدید با تم دارک و لایت",
-            "ذخیره‌سازی ابری رمزنگاری‌شده کانفیگ‌ها",
-            "همگام‌سازی خودکار کانکشن‌ها بین همه دستگاه‌ها",
-            "راه‌اندازی هوشمند سرور شخصی",
-            "پلن‌های Premium VPN",
-            "اتصال خودکار هوشمندتر به بهترین سرور",
-            "برنامه رفرال و وفاداری",
-            "اطلاع‌رسانی با ایمیل، تلگرام و نوتیفیکیشن",
-            "ایمپورت فایل v4f و جزئیات مصرف هر سرور",
-            "تنظیمات DoH و رفع مشکل SSH و حافظه"
+            "افزودن تونل‌های DNS، AmneziaWG، GooseRelay و Tor، و گسترش پشتیبانی Xray و sing-box شامل VLESS Encryption، XHTTP، XDRIVE، Hysteria، TUIC، AnyTLS، OpenVPN و OpenConnect.",
+            "وارد کردن پروفایل‌های SlipNet dnstt و Aether WARP MASQUE.",
+            "تست‌های دانلود از محدودیت زمانی‌ای که شما تنظیم کرده‌اید استفاده می‌کنند.",
+            "بهبود تست سرعت و اتصال به سریع‌ترین VPN.",
+            "افزودن کانفیگ از طریق URL و فایل.",
+            "پذیرش کانفیگ‌های بدون‌سرور"
+          ]
+        },
+        "ru": {
+          "title": "v4freedom v4.2.0 — 25+ поддерживаемых протоколов",
+          "features": [
+            "Добавлены DNS-туннели, AmneziaWG, GooseRelay и Tor; расширена поддержка Xray и sing-box, включая VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN и OpenConnect.",
+            "Импорт профилей SlipNet dnstt и Aether WARP MASQUE.",
+            "Тесты загрузки теперь используют ваш настроенный лимит времени.",
+            "Улучшен тест скорости и выбор самого быстрого VPN.",
+            "Добавлена возможность добавлять конфигурацию по URL и из файла.",
+            "Поддержка безсерверных конфигураций."
+          ]
+        },
+        "tr": {
+          "title": "v4freedom v4.2.0 - 25+ desteklenen protokol",
+          "features": [
+            "DNS tünelleri, AmneziaWG, GooseRelay ve Tor eklendi; ayrıca Xray ve sing-box desteği VLESS Encryption, XHTTP, XDRIVE, Hysteria, TUIC, AnyTLS, OpenVPN ve OpenConnect dahil genişletildi.",
+            "SlipNet dnstt ve Aether WARP MASQUE profillerini içe aktarın.",
+            "İndirme testleri, yapılandırdığınız zaman sınırını kullanır.",
+            "Hız testi ve en hızlı VPN'e bağlanma iyileştirildi.",
+            "URL ve dosyadan yapılandırma ekle.",
+            "Sunucusuz yapılandırmaları kabul et."
+          ]
+        },
+        "zh": {
+          "title": "v4freedom v4.2.0 - 支持 25+ 协议",
+          "features": [
+            "新增 DNS 隧道、AmneziaWG、GooseRelay 和 Tor，并扩展对 Xray 与 sing-box 的支持，包含 VLESS Encryption、XHTTP、XDRIVE、Hysteria、TUIC、AnyTLS、OpenVPN 和 OpenConnect。",
+            "导入 SlipNet dnstt 与 Aether WARP MASQUE 配置文件。",
+            "下载测速遵循您已配置的时间限制。",
+            "改进速度测试并提升连接到最快 VPN 的体验。",
+            "支持从 URL 和文件添加配置。",
+            "接受无服务器（serverless）配置。"
           ]
         }
       }
