@@ -1,0 +1,2786 @@
+{
+  "@@locale": "en",
+  "appName": "v4freedom",
+  "welcomeHomeMessage": "Freedom lies in being bold.",
+  "settings": "Settings",
+  "save": "Save",
+  "profile": "Profile",
+  "defaultLabel": "Default",
+  "connection": "Connection",
+  "serverIp": "Server IP",
+  "serverIpHint": "127.0.0.1",
+  "serverPort": "HTTP proxy port",
+  "serverPortHint": "10810",
+  "socksProxyPort": "SOCKS5 proxy port",
+  "socksProxyPortHint": "10811",
+  "ipv6": "IPv6",
+  "ipv6Hint": "Enable IPv6 forwarding. If the server supports IPv6, you can access IPv6 contents from IPv4 network with this enabled.",
+  "udpForwarding": "UDP Forwarding",
+  "udpForwardingHint": "Forward UDP packets to badvpn-udpgw via SOCKS5. This needs badvpn-udpgw running on the remote server (normally listening on 127.0.0.1) to work.",
+  "udpGateway": "UDP Gateway",
+  "udpGateWayHint": "127.0.0.1:7300",
+  "authentication": "Authentication",
+  "authUsernamePassword": "Username & Password Authentication",
+  "username": "Username",
+  "password": "Password",
+  "advanced": "Advanced",
+  "route": "Region",
+  "routeAll": "All (Default)",
+  "routeNonChn": "Non-Chinese IPs",
+  "dnsServer": "Remote DNS Server",
+  "dnsPort": "Remote DNS Port(TCP)",
+  "connectOnBoot": "Connect on Boot",
+  "perAppProxy": "Per-app Proxy",
+  "perAppProxyHint": "Choose which apps use the VPN",
+  "bypassMode": "Bypass Mode",
+  "bypassModeHint": "On: the selected apps skip the VPN. Off: only the selected apps use the VPN.",
+  "appList": "App List",
+  "appListHint": "Only the selected apps will use the VPN",
+  "appListHintBypass": "The selected apps will skip the VPN",
+  "appListEmptyOnlyWarning": "No app selected: no app will use the VPN",
+  "appListBrowserBypassWarning": "A browser is selected: websites in it will not open through the VPN",
+  "vpnAddressUrl": "Vpn Url",
+  "vpnAddressUrlHint": "Enter your url or urls or base64 e.g. vmess://, trojan://, ss://, vless://, v4freedom:// or https//:",
+  "vpnAddressUrlError": "Your url should contain  vmess://, trojan://, ss://, vless://, v4freedom:// or https//:",
+  "vpnAddressUrlPublicly": "Donate this connection",
+  "configFileNoValidConfig": "No valid config found in this file.",
+  "configFileUnsupportedType": "Choose a .txt, .conf, or .v4f file.",
+  "configFileMustBeText": "This file is not a valid text file.",
+  "topServers": "Top VPN Servers",
+  "otherServers": "All VPN Servers",
+  "premiumVpnServersSection": "Premium VPN Servers",
+  "premiumVpnGetCta": "Get",
+  "yourServers": "Your VPN Servers",
+  "noServer": "No VPN servers are currently available.\nPlease try again in a few minutes.",
+  "connected": "Connected",
+  "yourIP": "Your IP",
+  "yourVpnAddedSuccessfully": "Your VPN added successfully",
+  "yourVpnAddedFailure": "Your VPN url format is not right!",
+  "general": "General",
+  "enableSniffingTitle": "Enable Sniffing",
+  "enableSniffingHint": "Try sniff domain from the packet",
+  "enableLocalDNS": "Enable local DNS",
+  "enableLocalDNSHint": "DNS processed by core's DNS module",
+  "enableFakeDNS": "Enable fake DNS",
+  "enableFakeDNSHint": "Local DNS returns fake IP address",
+  "routing": "Routing",
+  "domainStrategy": "Domain Strategy",
+  "customRules": "Custom Rules",
+  "predefinedRules": "Predefined rules",
+  "allowConnectionsFromLAN": "Allow connections from the LAN",
+  "allowConnectionsFromLANHint": "Other devices can connect to proxy by your ip address through socks/http, Only enable in trusted network to avoid unauthorized connection",
+  "asIS": "AsIS",
+  "ipIfNonMatch": "IPIfNonMatch",
+  "ipOnDemand": "IPOnDemand",
+  "globalProxy": "Global Proxy",
+  "bypassingLAN": "Bypassing the LAN address then proxy",
+  "globalDirect": "Global direct",
+  "downloadFromStore": "Download from store",
+  "downloadFromDirectLink": "Download from direct link",
+  "newVersionLabel": "New Version: {version}",
+  "@newVersionLabel": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "viewButton": "View",
+  "tcpPingTest": "Ping Test",
+  "pingTest": "Proxy Delay Test",
+  "fastestServersAutomaticallyLabel": "Auto-test VPN speed",
+  "findingFastestVPNsStarted": "Finding the fastest VPNs started",
+  "findingFastestVPNsCompleted": "Finding the fastest VPNs completed",
+  "findingFastestVPNsProgress": "Progress {percent}%",
+  "@findingFastestVPNsProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "cancel": "Cancel",
+  "stop": "Stop",
+  "downloadSpeedTest": "Download Speed Test",
+  "theBestServerDialogTitle": "Fastest servers for you",
+  "theBestServersProcessStarted": "The Process is started. You will be informed very soon when it is finished",
+  "vpnProtocolType": "VPN Protocol Type",
+  "remark": "Remark",
+  "address": "Address",
+  "port": "Port",
+  "id": "Id",
+  "alterId": "Alter Id",
+  "security": "Security",
+  "transport": "Transport",
+  "network": "Network",
+  "headType": "Head Type",
+  "requestHost": "Request host",
+  "requestHostHint": "host/ws host/h2 host/QUIC security",
+  "path": "path",
+  "pathHint": "ws path/h2 path/QUIC key/kcp seed/gRPC serviceName",
+  "tls": "TLS",
+  "flow": "Flow",
+  "encryption": "Encryption",
+  "vlessEncryptionKey": "Encryption key",
+  "vlessEncryptionKeyInvalid": "Paste the whole value from the panel, e.g. mlkem768x25519plus.native.0rtt.<key>",
+  "sni": "SNI",
+  "fingerprint": "Fingerprint",
+  "alpn": "Alpn",
+  "publicKey": "Public Key",
+  "shortId": "Short Id",
+  "spiderX": "SpiderX",
+  "madeWithLoveInEarth": "Made with ❤️ in 🌎",
+  "rateApp": "Rate & Review App",
+  "about": "About",
+  "chooseProtocol": "Choose a protocol",
+  "copiedClipboard": "Copied to your clipboard!",
+  "aboutDescription1": "v4freedom is a fast, secure VPN app for every platform.",
+  "aboutDescription2": "Connect with a single click using free servers shared by the community, or step up to Premium VPN, run by us with no logs, for dedicated speed and quality. Bring your own server, sync everything across your devices, and stay in control of your connection. We never collect or log the websites you visit.",
+  "aboutDescription3": "Main features:\n- A fresh, modern design with dark and light themes.\n- Free community servers: shared by users to bypass censorship. We do not control them, but we test them and always try to list the safest ones.\n- Premium VPN servers run by us: built for security, with no logs and dedicated speed.\n- Smart personal server setup: turn your own server into a VPN in a few taps.\n- Encrypted cloud storage: your configs and subscriptions are encrypted with your own passphrase and sync automatically across all your devices.\n- Import configs from files, links or QR codes, with .v4f file support.\n- Smarter auto-connect to the best and fastest server for your network, or pick a server yourself.\n- Many protocols: VLESS (Reality, XHTTP, encryption), VMess, Trojan, Shadowsocks, SOCKS, WireGuard, WARP, AmneziaWG, Hysteria 2, TUIC, AnyTLS, ShadowTLS, Naive, MASQUE, OpenVPN, OpenConnect, SSH, Tor, DNS tunnels (Soar, VayDNS, MasterDnsVPN) and GooseRelay.\n- Our proprietary v4freedom protocol.\n- Full speed testing (tcping, real delay, httping) and a Site Checker to find the server that opens your sites.\n- Subscription groups with auto-update, speed sorting and smart configurations.\n- VPN, Proxy and System proxy modes, connection sharing with other devices on your network, advanced bypass rules and per-app proxy.\n- DoH (DNS over HTTPS) settings for more private DNS.\n- Connection reports and diagnostics to get help fast, without sharing your servers or the sites you visit.\n- Smart notifications by email, Telegram and push.\n- Referral and loyalty program, and free data by watching ads.\n- Per-device keys for stronger account security.\n- Ads blocker.\n- Available on mobile and desktop, in many languages.\n- Join the v4freedom community to share and discover VPN servers.",
+  "aboutDescription4": "To install other versions of the app (Android, iOS, MacOs, Windows, Linux), reach out to v4freedom.com",
+  "aboutDescription5": "To contact us, send an email to contact@v4freedom.com",
+  "scanQRCode": "Please scan a VPN QR code with keeping camera on the code for a few seconds",
+  "qrCodeScannedSuccessfully": "QR code scanned successfully",
+  "url": "Url",
+  "manual": "Manual",
+  "qrcode": "QR Code",
+  "vpnNotificationContentTitle": "v4freedom VPN activated",
+  "vpnNotificationContentText": "Connected to {name}",
+  "@vpnNotificationContentText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "lastChecked": "Last Checked: {duration}",
+  "@lastChecked": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "requestFastVpn": "Request Fast VPNs?",
+  "domesticDnsServer": "Domestic DNS Server",
+  "tutorialFirstStepSentence1": "Want to find fast VPNs every time\n you open the app? \nI can show you how! Follow me...",
+  "tutorialFirstStepSentence2": "Click the below menu",
+  "tutorialSecondStepSentence1": "Then click the above button",
+  "tutorialSecondStepSentence2": "And wait until the progress bar \nis displayed in the bottom bar.",
+  "tutorialThirdStepSentence1": "Wait until the progress is completed.",
+  "tutorialFourStepSentence1": "These servers are fast VPNs based on your network.",
+  "tutorialFourStepSentence2": "You also access the items on Top VPNs Servers section.",
+  "tutorialFourStepSentence3": "Select a item from the list",
+  "tutorialFiveStepSentence1": "Click the above button and connect to VPN",
+  "tutorialSixStepSentence1": "If the 'Request Fast VPNs' button \nhas been clicked recently, \nthis list is up to date, and \nyou can choose another fast VPN from the list above.",
+  "tutorialSixStepSentence2": "New servers are updated every hour on the app. \nMake sure to click the 'Request Fast VPNs' button \noften to find the best servers.",
+  "tutorial": "Tutorial",
+  "stopConnectingToVPN": "Stop connecting to the VPN",
+  "download": "Download",
+  "upload": "Upload",
+  "siteCheckerList": "Sites Checker List",
+  "siteCheckerListHint": "Enter the URLs, want to be tested to find the fastest VPN",
+  "siteCheckerListTitle": "Site Checker",
+  "addSiteDomain": "Add Site Domain",
+  "addSiteDomainHint": "e.g. google.com",
+  "siteDomainExists": "Your domain is already added!",
+  "pleaseEnterDomain": "Please enter a domain",
+  "pleaseEnterValidDomain": "Please enter a valid domain",
+  "language": "Language",
+  "yourVPNIsAlreadyAdded": "Your VPN is already added",
+  "internetIsNotConnected": "The Internet is not connected! Please check your connection!",
+  "sortYourVpnBySpeed": "Sort by Speed",
+  "searchVPNHint": "Search by IP or Country",
+  "searchPersonalHint": "Search by IP, Country Code, Protocol or Remark",
+  "noItemFound": "No Item Found",
+  "showMoreVPNs": "Show More VPNs",
+  "socketTimeout": "Connection timeout",
+  "socketTimeoutHint": "How long to wait for a server connection.",
+  "httpGetTimeout": "HTTP response timeout",
+  "httpGetTimeoutHint": "Http get request timeout for speed tester(seconds)",
+  "httpDownloadTimeout": "Download timeout",
+  "httpDownloadTimeoutHint": "Http download request timeout for speed tester(seconds)",
+  "maximumIterationForSpeedTester": "Max. servers to test",
+  "maximumIterationForSpeedTesterHint": "Maximum number of servers to test for identifying the fastest VPN.(5 to 200)",
+  "autoUpdateSubscriptionInterval": "Auto-update interval",
+  "autoUpdateSubscriptionIntervalHint": "Interval (Minutes, Min: 15)",
+  "confirmDeletion": "Confirm Deletion",
+  "confirmDeletionBody": "Are you sure you want to delete this item? This action cannot be undone.",
+  "yes": "Yes",
+  "subscriptionGroups": "Subscription Groups",
+  "subscriptionGroup": "Subscription Group",
+  "editForm": "Edit Form",
+  "pleaseEnterRemark": "Please enter remark",
+  "fieldRequired": "This field is required",
+  "invalidOvpnProfile": "This is not a usable OpenVPN profile: it needs a remote server.",
+  "torSectionTitle": "Tor",
+  "torStatusReady": "Tor is ready",
+  "torStatusMissing": "Tor is not installed. Download it, or choose where it is.",
+  "torPathLabel": "Path to the tor program (optional)",
+  "torChoosePath": "Choose the tor program",
+  "torDownload": "Download Tor",
+  "torDownloadFailed": "The download failed",
+  "torDownloadHint": "Downloads the official Tor Expert Bundle {version} from torproject.org, checks it against the checksum built into the app, and keeps it in the app's folder.",
+  "@torDownloadHint": {"placeholders": {"version": {"type": "String"}}},
+  "proxyCoreTitle": "Core for shared protocols",
+  "proxyCoreHint": "Xray is the default. VLESS, VMess, Trojan, Shadowsocks and SOCKS can also run on sing-box, if a server connects better with it. Hysteria, TUIC and the other protocols only one core has always use that core.",
+  "updateManually": "Enable update manually",
+  "updateAutomatically": "Enable update Automatically",
+  "enableSortingSpeed": "Enable sorting by speed",
+  "urlHint": "Enter http URL, e.g. https://v4freedom.com/subscription",
+  "pleaseEnterUrl": "Please enter URL",
+  "pleaseEnterValidUrl": "Please enter valid URL",
+  "yourChangesSavedSuccessfully": "Your changes saved successfully.",
+  "yourChangesNotSaved": "Your changes is not saved! Something is wrong!",
+  "update": "Update",
+  "appConfiguration": "App Configuration",
+  "enableMux": "Enable Mux",
+  "enableMuxHint": "Faster, but it may cause unstable connectivity, customize how to handle TCP, UDP and QUIC below",
+  "muxTcpConnections": "TCP Connections",
+  "muxTcpConnectionsHint": "-1 to 1024",
+  "muxXudpConnections": "XUDP Connections",
+  "muxXudpConnectionsHint": "-1 to 1024",
+  "muxQuicTunnel": "Handling of QUIC in mux tunnel",
+  "deleteVPNsFromSubscriptionWithoutSpeed": "Remove failed VPNs",
+  "yourVpns": "Your VPNs",
+  "showAll": "Show All",
+  "searchSubscriptionByUrlAndRemark": "Search by URL or Remark",
+  "searchHint": "Search your query",
+  "vpnLinkShareMessage": "⚡ Your next VPN is one tap away.\nOpen this link to add it to v4freedom:\n\n{url}\n\nv4freedom.com",
+  "@vpnLinkShareMessage": {
+    "description": "Message sent when sharing a VPN import link. Keep the link on its own line.",
+    "placeholders": {
+      "url": { "type": "String" }
+    }
+  },
+  "searchAppName": "Search App Name or Package Name",
+  "checkYourInternetAndVpn": "Please check your internet and VPN connection! If your internet is connected, Please connect your VPN!",
+  "httpUrlUnreachable": "Your HTTP URL is unreachable!",
+  "noValidUrlsFound": "Your input doesn't contains any valid URLs",
+  "tlsFragment": "Enable TLS Fragment",
+  "tlsFragmentSize": "TLS Fragment Size",
+  "tlsFragmentSizeHint": "e.g. 10-100",
+  "tlsFragmentSleep": "TLS Fragment Sleep(ms)",
+  "tlsFragmentSleepHint": "e.g. 50-200 ms",
+  "mode": "Mode",
+  "vpn": "VPN",
+  "proxy": "Proxy",
+  "vpnHelperTitle": "VPN service needs attention",
+  "vpnHelperUnreachableMessage": "Full-device VPN mode runs through a small background service, and it isn't running.",
+  "vpnHelperUnauthorizedMessage": "The VPN service is running, but this account is not allowed to use it yet.",
+  "vpnHelperIncompatibleMessage": "This app and the VPN service are different versions. Update or reinstall v4freedom so both match.",
+  "vpnHelperHintLinuxPackage": "Start it with:\nsudo systemctl enable --now v4freedom-core-service",
+  "vpnHelperHintAppImage": "The AppImage needs a one-time installation of the VPN service. You will be asked for your password.",
+  "vpnHelperHintSnap": "Connect the Snap permissions once, then restart the app:\nsudo snap connect v4freedom:network-control\nsudo snap connect v4freedom:network-observe\nsudo snap connect v4freedom:network-setup-control\nsudo snap connect v4freedom:firewall-control\nsudo snap restart v4freedom.core-service",
+  "vpnHelperHintWindows": "Repair the service below (administrator approval is needed once), or reinstall v4freedom.",
+  "vpnHelperHintWindowsPackaged": "The VPN service is installed and updated by the Microsoft Store. If it is not running yet, wait a few seconds and check again; otherwise reinstall or update v4freedom from the Microsoft Store.",
+  "vpnHelperRepairButton": "Install / start VPN service",
+  "vpnHelperEnrollButton": "Allow this account",
+  "vpnHelperWorking": "Waiting for approval…",
+  "vpnHelperActionFailed": "That did not work. You can try again, or use Proxy mode instead.",
+  "vpnHelperCheckAgain": "Check again",
+  "vpnHelperStartFailed": "The connection could not be started. Try another server. If this keeps happening, send a report from Support.",
+  "vpnHelperLocalBlocked": "The connection engine started, but this computer blocked the app from reaching it. Security software or a firewall may be blocking local connections. Allow v4freedom in it, or turn it off briefly, then try again.",
+  "vpnHelperTunnelLost": "The VPN service stopped the connection. Your network is back to normal.",
+  "vpnHelperReleaseFailed": "The VPN could not restore your network. Use \"Reset Network Settings to Default\" to try again.",
+  "cloudStorageLimitTitle": "You've reached your free limit",
+  "cloudStorageLimitMessage": "Free accounts can save up to {limit} items in Cloud Storage. Upgrade to Pro for unlimited saves.",
+  "@cloudStorageLimitMessage": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "minimumIterationForSpeedTester": "Min. servers to test",
+  "minimumIterationForSpeedTesterHint": "Minimum number of servers to test for identifying the fastest VPN.(1 to 50)",
+  "refresh": "Refresh",
+  "remoteDnsPortHint": "53",
+  "localDnsPort": "Local DNS Port(TCP)",
+  "connect": "Connect",
+  "disconnect": "Disconnect",
+  "exit": "Exit",
+  "routingProxyRule": "Rules",
+  "bypassCountryRoutingRules": "Countries & Websites",
+  "proxyRoutingRules": "Proxy IPs and sites",
+  "bypassRoutingRules": "Bypass IPs and sites",
+  "blockRoutingRules": "Block IPs and sites",
+  "addIpOrUrl": "Add IP or URL",
+  "addIpOrUrlHint": "e.g. google.com, 22.33.44.55",
+  "pleaseEnterValidIpOrUrl": "Please enter a IP or URL",
+  "ipOrUrlExists": "Your IP or URL is already added!",
+  "addCountry": "Add Country",
+  "countryExists": "Your Country is already added!",
+  "searchCountryName": "Search Country Name",
+  "blockAdvertisements": "Block Advertisements",
+  "onlyMyVpns": "Only My VPNs",
+  "onlyMyVpnsHint": "Hide all free and public VPNs. Only your Premium and personal VPNs are shown and used.",
+  "secretKey": "Secret Key",
+  "reserved": "Reserved",
+  "localAddress": "Local Address",
+  "localAddressHint": "IPV4/IPV6 separated by commas",
+  "mtu": "Mtu",
+  "mtuHint": "Default 1420",
+  "createWarpAccount": "Create your WARP account",
+  "warpAccountExists": "Your Warp account exists. Please select it from your VPN list",
+  "automaticallySwitchToAvailableVPNLabel": "Auto-switch VPN",
+  "tunnelDnsOverDohLabel": "Encrypted DNS (DoH) through the proxy",
+  "tunnelDnsOverDohHint": "Resolves names over TCP instead of UDP. Fixes servers that do not relay UDP. Needs an IP address as the DNS server.",
+  "dohProvider": "DoH provider",
+  "dohProviderDefault": "Default (the DNS server above)",
+  "dohProviderCustom": "Custom",
+  "dohCustomUrl": "DoH URL",
+  "dohCustomUrlInvalid": "Enter a valid https:// URL",
+  "dnsServerInvalid": "Enter an IP address, e.g. 1.1.1.1",
+  "dnsPortInvalid": "Enter a port between 1 and 65535",
+  "autoSwitchNoTraffic": "This server connects but no data is getting through, and no other server worked. Pick another server.",
+  "premiumVpnKeyringBlocked": "v4freedom can't use the system keyring, so Premium servers can't be added on this device. Allow it once, then restart the app:",
+  "supportReportSavedTo": "Report saved to {path}. Send this file to support.",
+  "@supportReportSavedTo": {"placeholders": {"path": {"type": "String"}}},
+  "supportReportEmailNote": "Please attach the report file saved at: {path}",
+  "@supportReportEmailNote": {"placeholders": {"path": {"type": "String"}}},
+  "proxyPortMoved": "Port {port} is used by {owner}, so v4freedom listens on {replacement} this time. Close that program to keep your usual port.",
+  "@proxyPortMoved": {"placeholders": {"port": {"type": "int"}, "owner": {"type": "String"}, "replacement": {"type": "int"}}},
+  "proxyPortMovedUnknown": "Port {port} is used by another program, so v4freedom listens on {replacement} this time.",
+  "@proxyPortMovedUnknown": {"placeholders": {"port": {"type": "int"}, "replacement": {"type": "int"}}},
+  "speedTestReachedNoServer": "The speed test couldn't reach any server, so the server list was left as it was. Check your internet connection, and close any other VPN or older copy of v4freedom.",
+  "fastServersNoneFoundTitle": "No fast server found",
+  "fastServersNoneFoundBody": "None of the servers could be reached. Check your internet connection, close any other VPN or older copy of v4freedom, then try again.",
+  "keyringBlockedTitle": "v4freedom can't use the system keyring",
+  "keyringBlockedBody": "Your desktop has no Secret portal, so v4freedom needs permission to use the system keyring. Without it the app can't remember your login, open your vault or add Premium servers. Run this command once in a terminal, then restart v4freedom:",
+  "geoipTooLargeForIphone": "Too large for iPhone and Mac: this country's rule is skipped",
+  "geoipCountryMissingTitle": "Country data not installed",
+  "geoipCountryMissingBody": "The built-in location file doesn't include {country}. Download the latest file to use it.",
+  "@geoipCountryMissingBody": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "geoipCountryStillMissing": "Still not available after the download",
+  "privacyPolicy": "Privacy Policy",
+  "privacyIntro": "v4freedom (\"we\") operates the v4freedom application (the \"Service\"). This page explains what information the Service handles and your choices. In short: we do not collect confidential information about you, and we never log the websites you visit or the data you send through the VPN. By using the Service you agree to this policy.",
+  "effectiveDate": "Effective Date",
+  "date": "November 18, 2026",
+  "infoCollection": "Information Collection & Use",
+  "infoCollectionDesc": "We do not collect confidential personal information. We never record the websites you visit, your DNS queries or the content of your traffic, and the sites in your Site Checker list stay on your device. We only handle the small amount of data the Service needs to work, described below.",
+  "personalData": "Personal Data",
+  "personalDataDesc": "You can use free servers without an account. If you sign in or buy a plan, we keep your email address, your subscription status and a hashed device ID, so we can tell your devices apart and apply your device limit. Payments are handled by the app stores or the payment provider; we never see your card number. We do not ask for your name, phone number, contacts, files or precise location.",
+  "usageData": "Usage Data",
+  "usageDataDesc": "We do not keep logs of your browsing activity. For plans with a data allowance we only count how much data an account has used; we never record where it went or what it contained. Servers you keep for your own devices are never shared.",
+  "publicServers": "Public servers",
+  "publicServersDesc": "Public servers are VPN servers that other users chose to share, to help people under heavy internet censorship connect for free. We do not own, run or control them, so we cannot see or vouch for what their owners do. We test the servers we receive and always try to list only the safest ones, but you use them at your own risk. For sensitive activity, use a Premium server or your own. If you share a server, it is uploaded with a hashed device ID and becomes available to other users.",
+  "premiumServers": "Premium servers",
+  "premiumServersDesc": "Premium servers are run and managed by us, are built for security and keep no logs: we do not record the websites you visit, your DNS queries or your traffic. Only the amount of data used is counted, to apply your plan.",
+  "privacyYourServers": "Your servers & cloud sync",
+  "privacyYourServersDesc": "Servers you add yourself are managed by you. If you use cloud sync, your configurations and subscriptions are encrypted with your own passphrase before they are stored, so we cannot read them.",
+  "supportData": "Support reports & diagnostics",
+  "supportDataDesc": "Reports are sent only when you ask. A connection report holds your app version, device model, connection state, changed settings, recent app logs and a short connection test, and never your server addresses, keys, passwords or the sites you visit. A full diagnostic asks for your consent first and adds timings, ISP, approximate city and country, network type and anonymized site IDs; your public IP address is used once and not stored. Support reports are kept for 90 days.",
+  "tracking": "Tracking & Cookies",
+  "trackingDesc": "We do not use cookies or tracking for marketing. To improve the app we collect anonymous usage events (which screens and features are used, never server addresses, keys, URLs or email addresses) with Google Analytics, or Matomo on Windows and Linux, and crash reports with Sentry, sent through our own address with sensitive details removed. Free users see ads from Google AdMob, and Google may use cookies or advertising identifiers; where required, you can change your choice under Privacy choices. Rewarded ads let free users earn extra data.",
+  "dataUse": "Use of Data",
+  "dataUseDesc": "Data is used only to run the Service: connecting you, applying your plan and device limit, fixing problems, improving the app and showing ads to free users. We do not sell your data.",
+  "dataTransfer": "Transfer of Data",
+  "dataTransferDesc": "Data is stored on servers we operate and with the providers named above: Google for analytics, notifications and ads, Sentry for crash reports, and the app stores and payment providers for purchases. It is encrypted in transit.",
+  "dataDisclosure": "Disclosure of Data",
+  "dataDisclosureDesc": "We do not sell or share your personal data with third parties, except the service providers named above. Because we keep no record of your browsing activity, we have none to give to anyone. To ask us to delete your account data, write to contact@v4freedom.com. We may update this policy; the date above shows the latest version.",
+  "addUrl": "Add URL",
+  "addUrlHint": "e.g. https://google.com",
+  "urlExists": "Your URL is already added!",
+  "supportUsText": "Connect with us on social media to support our growth and stay updated.",
+  "downloadGeoipAssets": "Routing data",
+  "downloadGeoipAssetsHint": "Get the latest routing data (geoip.dat and geosite.dat).",
+  "downloadingGeoipAssets": "Downloading GeoIP Assets...",
+  "lastDownloaded": "Last downloaded: {time}",
+  "@lastDownloaded": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "geoipDownloadSuccess": "GeoIP assets downloaded successfully",
+  "geoipDownloadError": "Failed to download GeoIP assets",
+  "retry": "Retry",
+  "searchHere": "Search here...",
+  "rulesIpAndSite": "IP & Site Rules",
+  "ip": "IP",
+  "site": "Site",
+  "all": "All",
+  "type": "Type",
+  "block": "Block",
+  "bypass": "Bypass",
+  "presharedKey": "Preshared Key",
+  "subscriptionTab": "Subscription",
+  "subscriptionStatusTitle": "Subscription status",
+  "noActiveSubscription": "No active subscription found.",
+  "statusLabel": "Status",
+  "planLabel": "Plan",
+  "categoryLabel": "Category",
+  "accessLabel": "Access",
+  "accessGranted": "Granted",
+  "accessLimited": "Limited",
+  "expiresLabel": "Expires",
+  "daysRemainingLabel": "Days remaining",
+  "autoRenewLabel": "Auto renew",
+  "subscriptionStatusActive": "Active",
+  "subscriptionStatusInactive": "Inactive",
+  "refreshStatus": "Refresh status",
+  "manageDevicesTitle": "Manage devices",
+  "noRegisteredDevices": "No registered devices found.",
+  "refreshDevices": "Refresh devices",
+  "releaseDevice": "Release",
+  "deviceRegisteredLabel": "Registered: {date}",
+  "@deviceRegisteredLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deviceLastSeenLabel": "Last seen: {date}",
+  "@deviceLastSeenLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deviceLimitReachedTitle": "Device Limit Reached",
+  "deviceLimitReachedMessage": "Your account is already active on another {os} device.\n\nTo use this device, log out from the other device first or contact support to release it.",
+  "@deviceLimitReachedMessage": {
+    "placeholders": {
+      "os": {
+        "type": "String"
+      }
+    }
+  },
+  "ok": "OK",
+  "loginFirstToContinueSubscribe": "Please login first to continue.",
+  "loginRequiredTitle": "Login required",
+  "loginRequiredMessage": "You'll need to log in or create a free account to continue.",
+  "deviceErrorLoad": "Unable to load devices.",
+  "deviceErrorRelease": "Unable to release device.",
+  "no": "No",
+  "proTitle": "v4freedom Pro",
+  "proTagline": "No Ads. No Limits. Just Freedom.",
+  "proBenefitAdFree": "Completely ad-free experience",
+  "proBenefitDiscounts": "Discounts on premium VPN servers",
+  "proBenefitSupport": "Support independent development",
+  "proBenefitsTitle": "Everything included with Pro",
+  "proBenefitAdFreeDescription": "A clean experience with no interruptions",
+  "proBenefitDailyVpn": "5 GB of free VPN every day",
+  "proBenefitDailyVpnDescription": "Daily premium VPN traffic included",
+  "proBenefitDiscountsDescription": "Pay less for essential and dedicated VPNs",
+  "proBenefitCloud": "Private unlimited cloud storage",
+  "proBenefitCloudDescription": "Encrypted and accessible only by you",
+  "proBenefitCloudDetailsTitle": "Private unlimited cloud storage",
+  "proBenefitCloudDetailsBody": "Your saved connections, personal servers, checked sites, and routing rules are stored encrypted and synced across your devices. Their contents are accessible only to you.",
+  "proBenefitCloudAllPlatforms": "Available across all your devices",
+  "proBenefitSupportDescription": "Help us keep v4freedom independent",
+  "monthlyLabel": "Monthly",
+  "dailyLabel": "Daily",
+  "premiumVpnDailyDataLimit": "1 GB data",
+  "quarterlyLabel": "3 Months",
+  "semiAnnualLabel": "6 Months",
+  "yearlyLabel": "Yearly",
+  "lifetimeLabel": "Lifetime",
+  "allOsLabel": "All OS",
+  "singleOsLabel": "Single OS - {os}",
+  "@singleOsLabel": {
+    "placeholders": {
+      "os": {
+        "type": "String"
+      }
+    }
+  },
+  "continueButton": "Continue",
+  "notNow": "Not Now",
+  "payButton": "Pay",
+  "chooseAvailableGateways": "Choose available gateways",
+  "noPaymentGatewaysAvailable": "No payment gateways available.",
+  "gatewayGooglePlay": "Google Play",
+  "gatewayAppStore": "App Store",
+  "gatewayStripe": "Stripe",
+  "gatewayCrypto": "Cryptocurrency",
+  "upgradeToPro": "Upgrade To v4freedom Pro",
+  "configReadyToAdd": "Config ready to add.",
+  "missingConfigUrl": "Missing config url.",
+  "paymentSuccess": "Payment successful.",
+  "paymentFailedOrCanceled": "Payment failed or was canceled.",
+  "paymentResultTitle": "Payment result",
+  "paymentResultSuccessTitle": "Payment successful!",
+  "paymentResultSuccessAppSub": "Your v4freedom Pro subscription is now active.",
+  "paymentResultSuccessVpnSub": "Your VPN purchase is confirmed.",
+  "paymentResultFailureTitle": "Payment failed",
+  "purchasedOsLabel": "Purchased OS",
+  "login": "Login",
+  "signUp": "Sign Up",
+  "welcomeBack": "Welcome back",
+  "createAccount": "Create your account",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "confirmPasswordLabel": "Confirm Password",
+  "countryConnectFrom": "Country you connect from",
+  "selectCountry": "Select country",
+  "emailRequired": "Email is required.",
+  "emailInvalid": "Enter a valid email.",
+  "passwordRequired": "Password is required.",
+  "passwordMin": "Password must be at least 6 characters.",
+  "confirmPasswordRequired": "Confirm your password.",
+  "passwordsDoNotMatch": "Passwords do not match.",
+  "countryRequired": "Country is required.",
+  "confirmEmailTitle": "Confirm your email",
+  "confirmEmailMessage": "Please check your email and click the confirmation link to complete your registration.\nIf you don’t see the email, please check your spam or junk folder.",
+  "confirmEmailDone": "I already confirm my email",
+  "usernameRequired": "Username is required.",
+  "countryLabel": "Country",
+  "notifyEmailTitle": "Email notifications",
+  "notifyEmailSubtitle": "Get updates about your plan and VPN by email.",
+  "notifyTelegramTitle": "Telegram notifications",
+  "notifyTelegramLinkedSubtitle": "Get updates about your plan and VPN on Telegram.",
+  "notifyTelegramUnlinkedSubtitle": "Link your Telegram account first to turn this on.",
+  "linkTelegramButton": "Link Telegram",
+  "telegramLinked": "Telegram linked",
+  "telegramLinkCodeHint": "If the bot asks you to open the app again, send it this message:",
+  "telegramLinkCopyMessage": "Copy message",
+  "telegramLinkOpenAgain": "Open Telegram again",
+  "telegramLinkNotConfirmed": "Telegram wasn't linked. Tap the button to try again.",
+  "saveChanges": "Save changes",
+  "profileSaved": "Profile saved",
+  "profileSaveFailed": "Failed to save profile",
+  "logout": "Logout",
+  "deleteUserData": "Delete User Data",
+  "deleteUserDataTitle": "Delete User Data",
+  "deleteUserDataMessage": "This will permanently delete all your VPNs, servers, subscriptions, rules, and vault data from the cloud. This cannot be undone.",
+  "deleteUserDataStoreWarning": "If you have an active subscription through the App Store or Google Play, deleting your data here does not cancel it — please cancel it yourself from the store to stop future billing.",
+  "deleteUserDataConfirm": "Delete Everything",
+  "deleteUserDataFailed": "Failed to delete your data. Please try again.",
+  "notAvailable": "--",
+  "avatarPlaceholder": "?",
+  "termsOfUseEula": "Terms of Use (EULA)",
+  "syncSubscriptionTitle": "Sync your subscription",
+  "syncSubscriptionMessage": "Your purchase is active on this device. Sign in to sync your plan across platforms.",
+  "connectToFastest": "Connect now",
+  "forgotPassword": "Forgot password?",
+  "rememberMe": "Remember me",
+  "backToLogin": "Back to login",
+  "resetPasswordTitle": "Reset your password",
+  "resetPasswordMessage": "Enter your email address and we'll send you a link to reset your password.",
+  "resetPasswordSendLink": "Send reset link",
+  "resetPasswordSentTitle": "Check your email",
+  "resetPasswordSentMessage": "We've sent a password reset link to your email. Click the link to choose a new password.\nIf you don’t see the email, please check your spam or junk folder.",
+  "newPasswordTitle": "Set a new password",
+  "newPasswordMessage": "Choose a new password for your account.",
+  "newPasswordLabel": "New password",
+  "confirmNewPasswordLabel": "Confirm new password",
+  "resetPasswordSubmit": "Reset password",
+  "resetPasswordSuccessTitle": "Password updated",
+  "resetPasswordSuccessMessage": "Your password has been changed. You're now signed in.",
+  "resetLinkExpired": "This reset link is invalid or has expired. Please request a new one.",
+  "confirmationLinkExpired": "This confirmation link is invalid or has expired. Please request a new confirmation email.",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeDark": "Dark",
+  "themeLight": "Light",
+  "cloudSync": "Cloud sync",
+  "saveToCloud": "Save to cloud",
+  "removeFromCloud": "Remove from cloud",
+  "syncToCloud": "Sync to cloud",
+  "pullFromCloud": "Pull from cloud",
+  "cloudSyncSuccess": "Synced to cloud",
+  "cloudSyncError": "Cloud sync failed. Please try again.",
+  "cloudSyncSiteCheckers": "Site checkers synced to cloud",
+  "cloudSyncRules": "Rules synced to cloud",
+  "cloudSyncCountryRules": "Country rules synced to cloud",
+  "cloudSyncRemovedSuccess": "Removed from cloud",
+  "cloudSyncServers": "Server synced to cloud",
+  "cloudSyncSubscriptions": "Subscriptions synced to cloud",
+  "cloudImportSyncing": "Syncing cloud data ({step}/{total})",
+  "@cloudImportSyncing": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "vaultSetupTitle": "Secure Your Data",
+  "vaultSetupBody": "Create a vault passphrase to encrypt your VPN configurations. This passphrase cannot be recovered — store it safely.",
+  "vaultPassphraseHint": "Vault passphrase",
+  "vaultConfirmHint": "Confirm passphrase",
+  "vaultPassphraseMismatch": "Passphrases do not match.",
+  "vaultPassphraseTooShort": "Passphrase must be at least 8 characters.",
+  "vaultCreate": "Create Vault",
+  "vaultSkip": "Skip for now",
+  "vaultUnlockTitle": "Unlock Your Vault",
+  "vaultCheckFailed": "Couldn't check your secure vault. Check your connection.",
+  "vaultUnlockBody": "Enter your vault passphrase to access your encrypted data.",
+  "vaultUnlock": "Unlock",
+  "vaultForgot": "Forgot passphrase?",
+  "vaultResetTitle": "Reset Vault",
+  "vaultResetBody": "Resetting your vault will permanently delete all encrypted cloud data. Your local data is not affected. This cannot be undone.",
+  "vaultResetConfirm": "Reset and create new vault",
+  "vaultNewPassphraseHint": "New vault passphrase",
+  "vaultConfirmNewHint": "Confirm new passphrase",
+  "delete": "Delete",
+  "created": "Created",
+  "disconnected": "Disconnected",
+  "connecting": "Connecting...",
+  "connectionError": "Connection error",
+  "ownServers": "Self-Hosted Servers",
+  "addServer": "Add Server",
+  "editServer": "Edit Server",
+  "noOwnServers": "No servers added yet",
+  "deleteServer": "Delete Server",
+  "deleteServerConfirmation": "Are you sure you want to delete this server? This action cannot be undone.",
+  "serverLabel": "Server name",
+  "serverLabelHint": "e.g. My Hetzner VPS",
+  "sshHost": "Host",
+  "sshPort": "Port",
+  "sshUsername": "Username",
+  "connectSshDescription": "Connect over SSH — v4freedom installs and configures the VPN panel for you automatically.",
+  "usePrivateKey": "Use private key",
+  "usePrivateKeyHint": "Instead of a password",
+  "privateKey": "Private key (PEM)",
+  "sshPassword": "Password",
+  "sshPasswordHint": "SSH password",
+  "makePanelPublic": "Make panel accessible on public IP",
+  "makePanelPublicHint": "Off keeps the panel private behind an SSH tunnel",
+  "domainLabel": "Domain",
+  "domainHint": "e.g. vpn.example.com (optional)",
+  "domainInfoBody": "Point an A record at this server's IP — we'll verify it and get a free HTTPS certificate automatically. Using Cloudflare? Set the record to \"DNS only\" (grey cloud), not \"Proxied\" (orange cloud) — proxied records block certificate setup and VPN traffic.",
+  "publicAccessWarningTitle": "Expose this server publicly?",
+  "publicAccessWarningBody": "Anyone who discovers this server's address will be able to reach the VPN panel directly, without going through the app's SSH tunnel. Only enable this if you trust the network it's on.",
+  "enable": "Enable",
+  "accessLockedHint": "Locked after install — use Reconfigure Access to change",
+  "reconfigureAccess": "Reconfigure Access",
+  "reconfigureAccessWarningTitle": "Reconfigure Access",
+  "reconfigureAccessWarningBody": "This modifies your live server — nginx, certificates, and (if the address changed) the registered node/host will be updated. VPN connectivity may briefly drop during the change.",
+  "reconfiguring": "Reconfiguring...",
+  "reconfigureSuccess": "Access settings updated.",
+  "reconfigureFailed": "Reconfigure failed",
+  "deleteServerWithPanelConfirmation": "This permanently deletes the VPN panel and all its users and data from the server itself — not just from this app. This cannot be undone.",
+  "serverUnreachableTitle": "Can't reach your server",
+  "serverUnreachableBody": "We couldn't connect to this server. It may be offline or deleted, or its password or SSH settings may have changed.\n\nIf you remove it now, we won't be able to clean up anything installed on it. Remove it from the app anyway?",
+  "deletingServer": "Deleting server...",
+  "deletingServerWithPanel": "Deleting server and wiping its VPN panel...",
+  "serverDeleted": "Server deleted.",
+  "remoteCleanupNotConfirmed": "Remote cleanup couldn't be confirmed. The server was not removed from the app.",
+  "installRemnawave": "Install VPN Panel",
+  "installing": "Installing...",
+  "remnawavePanel": "VPN Panel",
+  "remnawavePanelDescription": "Install and manage a VPN panel on this server.",
+  "remnawaveInstalled": "VPN panel configured successfully!",
+  "installed": "Installed",
+  "managePanel": "Manage Panel",
+  "panelUrl": "Panel URL",
+  "apiToken": "API Token",
+  "manageNodes": "Manage Nodes",
+  "manageNodesDesc": "Add and configure VPN nodes on this server",
+  "manageUsers": "Manage Users",
+  "manageUsersDesc": "Create and manage VPN user accounts",
+  "openPanelWeb": "Open in Browser",
+  "detectingService": "Detecting VPN panel...",
+  "serviceDetected": "VPN panel configured successfully!",
+  "serviceNotFound": "VPN panel not found",
+  "autoSetup": "Quick Setup",
+  "autoSetupDesc": "Create a default host and user automatically",
+  "advancedManagement": "Advanced Management",
+  "advancedManagementDesc": "Manage users, hosts, and nodes",
+  "quickSetupRunning": "Setting up...",
+  "quickSetupDone": "Setup complete!",
+  "yourVpnUsers": "Your VPN Users",
+  "rawJsonProtocolLabel": "Raw JSON",
+  "rawJsonConfig": "Raw JSON Config",
+  "rawJsonConfigHint": "Paste a full xray or singbox JSON config. The server address, port, and protocol will be extracted automatically.",
+  "rawJsonRunAsIs": "Run the configuration as is",
+  "rawJsonRunAsIsHint": "Xray only. Its own outbounds, DNS and routing run exactly as written, even without a server (fragment / DNS configurations). The app only adds its own inbounds, so the VPN and proxy modes keep working. Leave it off for the usual way, which takes just the proxy outbound from the JSON.",
+  "rawJsonAddedCoreWarning": "Added, but it uses features the app's Xray ({version}) may not have, so it may not connect.",
+  "@rawJsonAddedCoreWarning": {"placeholders": {"version": {"type": "String"}}},
+  "rawJsonImportedSome": "{saved} of {total} configurations added.",
+  "@rawJsonImportedSome": {"placeholders": {"saved": {"type": "int"}, "total": {"type": "int"}}},
+  "rawJsonInvalidJson": "Invalid JSON — please check the format before saving.",
+  "rawJsonExtractError": "Could not extract server info from JSON",
+  "addVpn": "Add VPN",
+  "addVpnChooserDescription": "Choose how you'd like to add a connection.",
+  "addVpnPathConfigTitle": "Config",
+  "addVpnPathConfigDesc": "QR code, URL, subscription link, manual fields, or raw JSON",
+  "addVpnPathConfigTag": "Import existing",
+  "addVpnPathOwnSetupTitle": "Own Setup",
+  "addVpnPathOwnSetupDesc": "Connect to your own server over SSH and install VPN automatically",
+  "addVpnPathOwnSetupTag": "Self-hosted",
+  "addVpnPathPremiumTitle": "Premium VPN",
+  "addVpnPathPremiumDesc": "Essential or dedicated servers, ready in seconds — no setup needed",
+  "addVpnPathPremiumTag": "Fastest",
+  "addVpnPathVoucherTitle": "Redeem Voucher",
+  "addVpnPathVoucherDesc": "Have a code from a partner? Redeem it to unlock your plan",
+  "addVpnPathVoucherTag": "Code?",
+  "addVpnPathFreeTitle": "Free Configs",
+  "addVpnPathFreeDesc": "Pick from a list of free configs and add or remove them in one tap",
+  "addVpnPathFreeTag": "Free",
+  "freeConfigsTitle": "Free Configs",
+  "freeConfigsIntro": "These configs are provided by third parties. Your traffic passes through their servers, so avoid sensitive logins while using them.",
+  "freeConfigsWarpTitle": "WARP",
+  "freeConfigsWarpDesc": "Cloudflare WARP, with a free account created on this device",
+  "freeConfigsWarpConsent": "A free Cloudflare WARP account will be registered for this device and is subject to Cloudflare's terms.",
+  "freeConfigsPsiphonTitle": "Psiphon",
+  "freeConfigsPsiphonDesc": "The Psiphon network, with no account and nothing to set up",
+  "freeConfigsPsiphonConsent": "This entry connects through the Psiphon network and is subject to Psiphon's terms.",
+  "freeConfigsConsentDefault": "This config is provided by a third party. Traffic you send through it passes through their servers, so avoid sensitive logins.",
+  "freeConfigsAdd": "Add",
+  "freeConfigsRemove": "Remove",
+  "freeConfigsAdded": "Added to your VPNs",
+  "freeConfigsRemoved": "Removed from your VPNs",
+  "freeConfigsAddFailed": "Could not add this config",
+  "freeConfigsRemoveFailed": "Could not remove this config",
+  "freeConfigsLoadFailed": "Could not load the list",
+  "freeConfigsRetry": "Try again",
+  "freeConfigsCancel": "Cancel",
+  "freeConfigsContinue": "Continue",
+  "premiumVpnTitle": "Premium VPN",
+  "premiumVpnMyVpns": "My Premium VPNs",
+  "premiumVpnChooseHeadline": "Choose your VPN",
+  "premiumVpnChooseDescription": "Secure, high-speed, and unlimited — choose the VPN that fits you.",
+  "premiumVpnDedicatedTitle": "Dedicated",
+  "premiumVpnDedicatedSubtitle": "High-speed, static IP, unlimited data",
+  "premiumVpnSharedTitle": "Essential",
+  "premiumVpnSharedSubtitle": "High-speed, affordable, unlimited data",
+  "premiumVpnPlanBenefitsTitle": "What you get",
+  "premiumVpnFeatureHighSpeed": "High-speed connection",
+  "premiumVpnFeatureStaticIp": "A dedicated static IP",
+  "premiumVpnFeatureChooseCountry": "Your choice of country",
+  "premiumVpnFeatureUnlimitedData": "Unlimited data",
+  "premiumVpnFeatureAffordable": "Affordable pricing",
+  "premiumVpnFeatureBestServer": "Automatic connection to the best server",
+  "premiumVpnFeatureAllDevices": "One VPN for all your devices",
+  "premiumVpnChooseCountryTitle": "Choose your country",
+  "premiumVpnNoCountriesTitle": "No countries available",
+  "premiumVpnNoCountriesSub": "Please try again later.",
+  "premiumVpnNoCountrySearchResults": "No matching countries found",
+  "premiumVpnChoosePlanTitle": "Choose your plan",
+  "premiumVpnPlanHeaderSubtitle": "Choose a plan that works for you.",
+  "premiumVpnPreferredLocationLabel": "Preferred locations",
+  "premiumVpnPreferredLocationNone": "No preference",
+  "premiumVpnPreferredLocationCaption": "A preference, not a guarantee — we'll always aim to connect you to the fastest, most reliable server available.",
+  "premiumVpnPreferredLocationSheetTitle": "Preferred locations",
+  "premiumVpnPreferredLocationSheetSubtitle": "Your choice here is a preference, not a promise. We'll do our best to match it when we have capacity — but our top priority is always getting you the fastest, most reliable server, even if that's not exactly this one.",
+  "premiumVpnPreferredLocationNoneOption": "No preference — all countries",
+  "premiumVpnPreferredLocationSelectedCount": "{count, plural, one{1 country} other{{count} countries}}",
+  "premiumVpnFreeTitle": "Free daily VPN",
+  "premiumVpnFreeSubtitle": "5GB every day, included with your Pro subscription",
+  "premiumVpnFreeBadge": "FREE",
+  "premiumVpnFreeActivateButton": "Activate",
+  "premiumVpnFreeOpenButton": "Open",
+  "premiumVpnFreeBannerTitle": "5GB free VPN, every day",
+  "premiumVpnFreeBannerSubtitle": "Included with your Pro subscription — tap to activate",
+  "premiumVpnContinue": "Continue",
+  "premiumVpnOrderStatusTitle": "Your VPN",
+  "premiumVpnSettingUp": "Setting up your VPN…",
+  "premiumVpnSettingUpSub": "This only takes a few seconds.",
+  "premiumVpnCheckStatusHint": "Feel free to close this screen — you can always check your VPN's setup progress from Profile → Premium VPNs.",
+  "premiumVpnGoToPremiumVpns": "Go to Premium VPNs",
+  "premiumVpnReady": "Your VPN is ready!",
+  "premiumVpnReadySub": "Add it to your VPN list to start connecting.",
+  "premiumVpnReadyConnectSub": "Tap Connect to start using your VPN.",
+  "premiumVpnAddVpn": "Add VPN",
+  "premiumVpnConnect": "Connect",
+  "premiumVpnAddVpnSuccess": "VPN added to your list!",
+  "premiumVpnAddVpnSkip": "Not now",
+  "premiumVpnDone": "Done",
+  "premiumVpnSetupFailed": "VPN setup failed",
+  "premiumVpnSetupFailedSub": "Please try again or contact support.",
+  "premiumVpnClose": "Close",
+  "premiumVpnNoneYetTitle": "Get a faster, more reliable VPN",
+  "premiumVpnNoneYetSub": "Premium servers built for speed and stability — choose Dedicated or Essential and get connected in seconds.",
+  "premiumVpnNoneYetCta": "Get Fast VPN",
+  "premiumVpnDedicatedLabel": "Dedicated VPN",
+  "premiumVpnSharedLabel": "Essential VPN",
+  "premiumVpnRename": "Rename",
+  "premiumVpnRenew": "Renew",
+  "premiumVpnCancel": "Cancel",
+  "premiumVpnStatusProvisioning": "Provisioning",
+  "premiumVpnStatusFailed": "Failed",
+  "premiumVpnStatusActive": "Active",
+  "premiumVpnStatusCanceled": "Canceled",
+  "premiumVpnStatusExpired": "Expired",
+  "premiumVpnExpires": "Expires {date}",
+  "@premiumVpnExpires": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumVpnRenameTitle": "Rename VPN",
+  "premiumVpnCancelDialogTitle": "Cancel this VPN?",
+  "premiumVpnCancelDialogBody": "This VPN stops working immediately and any remaining time is lost. Canceling does not refund a payment.",
+  "premiumVpnFreeTrialNotice": "This free trial costs nothing, and nothing is charged when it ends. It simply expires on its own.",
+  "@premiumVpnFreeTrialNotice": {"description": "Shown on a free-trial Premium VPN detail screen instead of a Cancel button, so users don't cancel out of fear of being charged."},
+  "trialEndedDialogTitle": "Enjoyed the speed?",
+  "trialEndedDialogBodyQuota": "Your free trial traffic is used up. If you liked the speed, keep it going with unlimited Premium VPN.",
+  "trialEndedDialogBodyExpired": "Your free trial has ended. If you liked the speed, keep it going with unlimited Premium VPN.",
+  "trialEndedDialogGetUnlimited": "Get unlimited",
+  "trialEndedDialogDontShowAgain": "Don't show again",
+  "renewalPromptTitleWeek": "Your plan ends this week",
+  "renewalPromptBodyWeek": "Renew in one tap and your fast, private connection keeps running without a break.",
+  "renewalPromptTitleDay": "Less than a day left",
+  "renewalPromptBodyDay": "Renew now so your connection doesn't drop. It only takes a moment.",
+  "renewalPromptTitleExpired": "Your plan has ended",
+  "renewalPromptBodyExpired": "Renew in one tap to get your fast, private connection back.",
+  "renewalPromptRenewNow": "Renew now",
+  "promoDialogDontShowAgain": "Don't show again",
+  "@promoDialogDontShowAgain": {
+    "description": "Startup promo dialog (Admin Portal → App content): hides this promo for good; a new promo is shown again."
+  },
+  "@trialEndedDialogTitle": {"description": "One-time upsell dialog shown when the free trial VPN expires or its traffic quota runs out. Buttons open the Essential VPN plans or turn the dialog off."},
+  "@renewalPromptTitleWeek": {"description": "Reminder dialog for a paid Shared/Dedicated plan: shown once when it has a week left, once at a day left, and (repeating, until dismissed for good) after it ended. The button opens the matching paywall."},
+  "premiumVpnKeepIt": "Keep it",
+  "premiumVpnCancelVpn": "Cancel VPN",
+  "premiumVpnProSubscriptionRequired": "A valid Pro subscription is required on this device. Refresh your subscription status or check Manage devices.",
+  "premiumVpnActionFailed": "Something went wrong. Please try again.",
+  "premiumVpnsTab": "Premium VPNs",
+  "premiumVpnDetailTitle": "VPN Details",
+  "premiumVpnDetailStatus": "Status",
+  "premiumVpnDetailType": "Type",
+  "premiumVpnDetailExpires": "Expires",
+  "premiumVpnDetailCountry": "Country",
+  "premiumVpnDetailUsage": "Usage",
+  "premiumVpnUsageUnlimited": "Unlimited",
+  "premiumVpnUsageNotProvisioned": "This VPN is still being set up — usage will be available once it's ready.",
+  "premiumVpnRefresh": "Refresh",
+  "premiumVpnStageOrderingServer": "Ordering your server",
+  "premiumVpnStageBootingServer": "Waiting for your server to start",
+  "premiumVpnStageConnecting": "Connecting to your server",
+  "premiumVpnStageInstalling": "Installing your VPN",
+  "premiumVpnStageFinishing": "Finishing setup",
+  "premiumVpnSetupTakingLonger": "This is taking longer than usual",
+  "premiumVpnSetupTakingLongerSub": "We'll notify you as soon as your VPN is ready — you can safely close this screen.",
+  "premiumVpnProvisioningUnavailableTitle": "Setup delayed",
+  "premiumVpnProvisioningUnavailableMessage": "Provisioning for this country isn't available automatically right now. Please check your VPN status in Profile → Premium VPNs in about an hour. If it hasn't changed after 24 hours, please contact support.",
+  "premiumVpnUsageProvisioningIssue": "There was an issue setting up this VPN. Please try again in a few minutes.",
+  "premiumVpnIncludedServers": "Servers",
+  "premiumVpnExpiresInDay": "Expires in 1 day",
+  "premiumVpnExpiresInDays": "Expires in {days} days",
+  "@premiumVpnExpiresInDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "premiumVpnExpiresToday": "Expires today",
+  "premiumVpnExpiredLabel": "Expired",
+  "premiumVpnReadyNotificationTitle": "Your VPN is ready",
+  "premiumVpnReadyNotificationBody": "Your premium VPN connection is now active.",
+  "premiumVpnSetupFailedNotificationTitle": "VPN setup failed",
+  "premiumVpnSetupFailedNotificationBody": "We couldn't set up your VPN — please try again or contact support.",
+  "premiumVpnAddNetworkError": "Your network couldn't reach the VPN server. Connect to any VPN in the app or switch to another network, then try adding it again.",
+  "@premiumVpnAddNetworkError": {
+    "description": "Shown when adding a Premium VPN fails because the subscription could not be downloaded over the current network (timeout or connection error)."
+  },
+  "redeemVoucher": "Redeem Voucher",
+  "redeemVoucherTitle": "Redeem Voucher",
+  "redeemVoucherHeading": "Have a voucher code?",
+  "redeemVoucherSubheading": "Enter the code your partner gave you to see what it unlocks.",
+  "redeemVoucherCodeHint": "Voucher code",
+  "redeemVoucherCodeRequired": "Please enter a voucher code.",
+  "redeemVoucherSubmit": "Check Voucher",
+  "redeemVoucherPlanPreviewTitle": "Your Voucher",
+  "redeemVoucherConfirmAction": "Redeem",
+  "redeemVoucherCountryLabel": "Country",
+  "redeemVoucherCountryRequired": "Please select a country.",
+  "redeemVoucherPreferredCountryLabel": "Preferred countries",
+  "redeemVoucherNoGatewayAvailable": "Voucher redemption isn't available for your region right now. Please contact support.",
+  "redeemVoucherPasteFromClipboard": "Paste from clipboard",
+  "referralMenuTitle": "Refer a friend",
+  "referralScreenTitle": "Refer a friend",
+  "referralHeading": "Invite friends, earn free data",
+  "referralSubheading": "Share your code. When a friend installs v4freedom, signs up, and gets a plan, you earn free data on your own plan.",
+  "referralYourCode": "Your referral code",
+  "referralCopyCode": "Copy code",
+  "referralCodeCopied": "Code copied",
+  "referralShareButton": "Share invite link",
+  "referralTermsTitle": "Terms",
+  "referralTermsBody": "You earn a reward only after your friend installs the app, confirms their account by email, and gets a plan — even the free trial. Free-trial and campaign rewards add 1 GB under their plan rules; paid Essential VPN rewards add 7 days. With Pro daily VPN, each successful referral adds 1 GB for today only, up to a 20 GB daily total; tomorrow resets to the standard 5 GB.",
+  "referralNeedsPlanTitle": "Get an essential VPN plan first",
+  "referralNeedsPlanBody": "You need an active Essential VPN plan or an active Pro subscription before you can refer friends.",
+  "referralNeedsPlanCta": "Choose a plan",
+  "referralStatsInvited": "Invited",
+  "referralStatsCompleted": "Completed",
+  "referralStatsRewards": "Rewards earned",
+  "referralEmptyTitle": "No referrals yet",
+  "referralEmptySubtitle": "Share your code to invite your first friend.",
+  "referralCodeFieldHint": "Referral code (optional)",
+  "referralSharePart1": "🎁 Join me on v4freedom — use my referral code and we'll both get free VPN data! Install the app, then enter code {code} at signup — or just open the link below:\n\n",
+  "@referralSharePart1": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "referralSharePart2": "\n\n📲 Download now:\n\nAndroid: v4f.me/gplay\niOS: v4f.me/appstore\nLinux: v4f.me/linux\nWindows: v4f.me/mstore\nAndroidDirectLink: v4f.me/android, v4f.me/android2\nWindowsDirectLink: v4f.me/windows, v4f.me/windows2\n\n👉 Follow us for updates: instagram.com/v4freedom/ | twitter.com/v4freedomvpn | t.me/v4freedomvpn",
+  "referralCodeChecking": "Checking…",
+  "referralCodeValid": "✓ Valid referral code",
+  "referralCodeUnknown": "Unknown code — will be ignored",
+  "panelNodes": "Nodes",
+  "panelUsers": "Users",
+  "panelActive": "Active",
+  "panelConfigProfiles": "Config Profiles",
+  "panelConfigProfilesDesc": "View inbound configurations",
+  "panelInternalSquads": "Internal Squads",
+  "panelInternalSquadsDesc": "Group inbounds and assign to users",
+  "panelExternalSquads": "External Squads",
+  "panelExternalSquadsDesc": "Manage external subscription squads",
+  "panelHosts": "Hosts",
+  "panelHostsDesc": "View configured proxy hosts",
+  "uiCreateConfigProfile": "Create Config Profile",
+  "uiCreateConfigProfileHelp": "Create a new config profile by entering a name below.\nYou can customize Xray config after creation.",
+  "uiProfileNameRequired": "Profile Name *",
+  "uiEnterProfileName": "Enter profile name",
+  "uiCreate": "Create",
+  "uiOptions": "Options",
+  "uiUUIDCopied": "UUID copied",
+  "uiContentCopied": "Content copied",
+  "uiEditConfigProfile": "Edit Config Profile",
+  "uiProfileName": "Profile Name",
+  "uiLoadTemplate": "Load Template",
+  "uiXrayConfig": "Xray Config",
+  "uiGeneratedKeypair": "Generated Keypair",
+  "uiCopyClose": "Copy & Close",
+  "uiSnippets": "Snippets",
+  "uiNewSnippet": "New snippet",
+  "uiNoSnippetsYetSentence": "No snippets yet.",
+  "uiSnippetCopied": "Snippet copied",
+  "uiSnippetNameRequired": "Snippet Name *",
+  "uiEnterSnippetNameCannotBeChangedLater": "Enter snippet name (cannot be changed later)",
+  "uiEditSnippet": "Edit Snippet",
+  "uiSelectTemplateToLoad": "Select Template to Load",
+  "uiSearchTemplatesLoading": "Search templates...",
+  "uiLoadingLoading": "Loading...",
+  "uiError": "Error",
+  "uiNotFound": "Not found",
+  "uiServerNotFound": "Server not found",
+  "uiAddLine": "Add line",
+  "uiSubscriptionTemplates": "Subscription Templates",
+  "uiDefaultTemplateInUseLoading": "Default template in use...",
+  "uiSubscriptionInfo": "Subscription info",
+  "uiOverrideSubscriptionSettings": "Override subscription settings",
+  "uiProfileTitle": "Profile Title",
+  "uiSupportLink": "Support Link",
+  "uiProfileUpdateIntervalHours": "Profile Update Interval (hours)",
+  "uiHappAnnounce": "Happ Announce",
+  "uiHappRouting": "Happ Routing",
+  "uiProfileWebpageURLEnabled": "Profile Webpage URL Enabled",
+  "uiServeJSONAtBaseSubscription": "Serve JSON At Base Subscription",
+  "uiShowCustomRemarks": "Show Custom Remarks",
+  "uiRandomizeHosts": "Randomize Hosts",
+  "uiHostOverrides": "Host Overrides",
+  "uiOverrideHostSettings": "Override host settings",
+  "uiServerDescription": "Server Description",
+  "uiHeaders": "Headers",
+  "uiHeaderName": "Header name",
+  "uiHeaderValue": "Header value",
+  "uiAddHeader": "Add header",
+  "uiHWIDSettingsOverride": "HWID Settings Override",
+  "uiEnableHWIDOverride": "Enable HWID Override",
+  "uiFallbackDeviceLimit": "Fallback Device Limit",
+  "uiMaxDevicesAnnounce": "Max Devices Announce",
+  "uiCustomRemarks": "Custom remarks",
+  "uiEnableOverride": "Enable Override",
+  "uiSubscriptionPageConfig": "Subscription Page Config",
+  "uiSubpageConfig": "Subpage Config",
+  "uiAddUser": "Add User",
+  "uiNoUsersYet": "No users yet",
+  "uiReset": "Reset",
+  "uiSubURL": "Sub URL",
+  "ownVpnShareTitle": "Share VPNs",
+  "ownVpnShareFailed": "Could not share the VPN link.",
+  "uiCopyVPNs": "Copy VPNs",
+  "uiVPNsCopied": "VPNs copied with an import link",
+  "uiEditUser": "Edit user",
+  "ownVpnAddAll": "Add all",
+  "ownVpnImportFailed": "Could not add VPN connections.",
+  "uiSelectConnection": "Select Connection",
+  "uiLettersDigitsAnd": "letters, digits, _ and -",
+  "uiPickDate": "Pick date",
+  "uiTrafficLimitGB0Unlimited": "Traffic limit (GB, 0 = unlimited)",
+  "uiTrafficStrategy": "Traffic Strategy",
+  "uiNoReset": "No reset",
+  "uiDailyReset": "Daily reset",
+  "uiWeeklyReset": "Weekly reset",
+  "uiMonthlyReset": "Monthly reset",
+  "uiExternalSquad": "External Squad",
+  "uiSelectAnExternalSquadToApplyCustomSettingsToThisUserSentence": "Select an external squad to apply custom settings to this user.",
+  "uiSelectAnExternalSquadLoading": "Select an external squad...",
+  "uiSubscriptionURLCopied": "Subscription URL copied",
+  "uiCopyURL": "Copy URL",
+  "uiAccessibleNodes": "Accessible Nodes",
+  "uiNoAccessibleNodesSentence": "No accessible nodes.",
+  "uiNoHistoryRecordsSentence": "No history records.",
+  "uiBandwidthStatsLast7Days": "Bandwidth Stats (last 7 days)",
+  "uiResetTraffic": "Reset Traffic",
+  "uiConnectionKeys": "Connection Keys",
+  "uiNoRegisteredDevicesSentence": "No registered devices.",
+  "uiSubscriptionURL": "Subscription URL",
+  "uiTrafficLimits": "Traffic & Limits",
+  "uiDataLimit": "Data Limit",
+  "uiEnterLimitInGB0Unlimited": "Enter limit in GB (0 = unlimited)",
+  "uiTrafficResetStrategy": "Traffic reset strategy",
+  "uiNeverReset": "Never reset",
+  "uiAccessSettings": "Access Settings",
+  "uiExpiryDate": "Expiry Date",
+  "uiSpecifyWhichInternalSquadsTheUserWillBeAMemberOfSentence": "Specify which internal squads the user will be a member of.",
+  "uiSearchSquadsLoading": "Search squads...",
+  "uiContactInformation": "Contact Information",
+  "uiTelegramID": "Telegram ID",
+  "uiEnterTelegramIDOptional": "Enter Telegram ID (optional)",
+  "uiEnterEmailOptional": "Enter email (optional)",
+  "uiDeviceTagSettings": "Device & Tag Settings",
+  "uiHWIDDeviceLimit": "HWID Device Limit",
+  "uiOnlyActiveWhenHWIDLimitIsEnabledInPanelSettingsSentence": "Only active when HWID Limit is enabled in panel settings.",
+  "uiDisableHWIDLimit": "Disable HWID Limit",
+  "uiDeviceLimitCount": "Device limit count",
+  "uiTag": "Tag",
+  "uiDescription": "Description",
+  "uiUserDescription": "User description",
+  "uiNoBandwidthDataSentence": "No bandwidth data.",
+  "uiTopNodes": "Top Nodes",
+  "uiEnabled": "Enabled",
+  "uiHidden": "Hidden",
+  "uiDisabled": "Disabled",
+  "uiNoConnectionKeysSentence": "No connection keys.",
+  "uiKeyCopied": "Key copied",
+  "uiCreateExternalSquad": "Create External Squad",
+  "uiMoreActions": "More Actions",
+  "uiManagement": "Management",
+  "uiAddAllUsers": "Add all users",
+  "uiRemoveAllUsers": "Remove all users",
+  "uiCopyUUID": "Copy UUID",
+  "uiExternalSquadName": "External Squad Name",
+  "uiMyAwesomeSquad": "My Awesome Squad",
+  "uiAddNode": "Add Node",
+  "uiRestart": "Restart",
+  "uiEditNode": "Edit node",
+  "uiInternalNameRequired": "Internal name *",
+  "uiAddressRequired": "Address *",
+  "uiNodePortRequired": "Node Port *",
+  "uiCountryCode": "Country code",
+  "uiEGUSDEXX": "e.g. US, DE, XX",
+  "uiPlugin": "Plugin",
+  "uiSelectPlugin": "Select plugin",
+  "uiNone": "None",
+  "uiConsumption": "Consumption",
+  "uiConsumptionMultiplier": "Consumption multiplier",
+  "uiConfigProfile": "Config Profile",
+  "uiSelectTheConfigProfileThatWillBeAppliedToThisNodeSentence": "Select the config profile that will be applied to this node.",
+  "uiActiveInbounds": "Active Inbounds",
+  "uiTrackingBilling": "Tracking & Billing",
+  "uiInfrastructureProvider": "Infrastructure Provider",
+  "uiNoProvidersAvailable": "No providers available",
+  "uiSelectProvider": "Select provider",
+  "uiTrackTrafficUsage": "Track traffic usage",
+  "uiTags": "Tags",
+  "uiEnterTagsCommaSpaceSemicolon": "Enter tags (comma, space, semicolon)",
+  "uiSelectConfigProfile": "Select Config Profile",
+  "uiDomainOrIPRequired": "Domain or IP *",
+  "uiConfigProfileOptional": "Config Profile (optional)",
+  "uiCopyCompose": "Copy compose",
+  "uiDockerComposeYmlCopied": "docker-compose.yml copied",
+  "uiCreateNode": "Create Node",
+  "uiEditHost": "Edit host",
+  "uiHostVisibility": "Host Visibility",
+  "uiRemarkRequired": "Remark *",
+  "uiInboundRequired": "Inbound *",
+  "uiNoInboundsAvailable": "No inbounds available",
+  "uiEGExampleCom": "e.g. example.com",
+  "uiPortRequired": "Port *",
+  "uiPickNodesResolvedFromThisHostVisualAssignmentOnlySentence": "Pick nodes resolved from this host. Visual assignment only.",
+  "uiExcludedInternalSquads": "Excluded Internal Squads",
+  "uiExcludeThisHostFromSpecificInternalSquadsSentence": "Exclude this host from specific Internal Squads.",
+  "uiConnectionOverrides": "Connection overrides",
+  "uiOverrideSNIFromAddress": "Override SNI from Address",
+  "uiKeepSNIBlank": "Keep SNI blank",
+  "uiPath": "Path",
+  "uiEGWs": "e.g. /ws",
+  "uiSecurityLayer": "Security Layer",
+  "uiVlessRouteID": "Vless Route ID",
+  "ui165535EmptyToDisable": "1–65535, empty to disable",
+  "uiHideHost": "Hide Host",
+  "uiExcludeFromSubscriptionType": "Exclude from Subscription Type",
+  "uiSelectOneOrMoreSubscriptionTypesToExcludeHostFromSentence": "Select one or more subscription types to exclude host from.",
+  "uiMiscSettings": "Misc settings",
+  "uiMaximum30Characters": "Maximum 30 characters",
+  "uiShuffleHost": "Shuffle Host",
+  "uiMihomoSpecific": "Mihomo Specific",
+  "uiEnableX25519mlkem768": "Enable x25519mlkem768",
+  "uiRemarkAndAddressAreRequired": "Remark and Address are required",
+  "uiPleaseSelectAnInbound": "Please select an inbound",
+  "uiAddSquad": "Add Squad",
+  "uiEditInternalSquad": "Edit Internal Squad",
+  "uiSquadName": "Squad name",
+  "uiSearchProfilesOrInboundsLoading": "Search profiles or inbounds...",
+  "uiFlatList": "Flat List",
+  "uiNoProfilesFound": "No profiles found",
+  "uiNoInboundsFound": "No inbounds found",
+  "uiAssignInbounds": "Assign Inbounds",
+  "uiHaveAPromoCodeRedeemItThroughTheStoreInsteadSentence": "Have a promo code? Redeem it through the store instead.",
+  "uiHaveAPromoCode": "Have a promo code?",
+  "uiPromoCode": "Promo code",
+  "uiApply": "Apply",
+  "uiFormat": "Format",
+  "uiClear": "Clear",
+  "uiPaste": "Paste",
+  "uiCopy": "Copy",
+  "uiMyXrayConfig": "My xray config",
+  "uiExpiresAt": "Expires: {date}",
+  "@uiExpiresAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "uiSquadMemberCount": "{name} ({count} members)",
+  "@uiSquadMemberCount": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uiSubscriptionRequestHistoryCount": "Subscription Request History ({count})",
+  "@uiSubscriptionRequestHistoryCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uiResetAllTrafficFor": "Reset all traffic for \"{username}\"?",
+  "@uiResetAllTrafficFor": {
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    }
+  },
+  "uiHwidDevicesCount": "HWID Devices ({count})",
+  "@uiHwidDevicesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uiLastConnected": "Last: {date}",
+  "@uiLastConnected": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "uiExpired": "Expired",
+  "uiToday": "Today",
+  "uiTomorrow": "Tomorrow",
+  "uiDaysLeft": "{count}d left",
+  "@uiDaysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uiMonthsLeft": "{count}mo left",
+  "@uiMonthsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uiErrorWithDetails": "Error: {details}",
+  "@uiErrorWithDetails": {
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "uiAddProfile": "Add profile",
+  "uiNoConfigProfilesFound": "No config profiles found.",
+  "uiMoreOptions": "More options",
+  "uiCopySnippet": "Copy snippet",
+  "uiEdit": "Edit",
+  "uiTemplatesSaved": "Templates saved",
+  "uiSettingsSaved": "Settings saved",
+  "uiHostOverridesSaved": "Host overrides saved",
+  "uiHeadersSaved": "Headers saved",
+  "uiHWIDSettingsSaved": "HWID settings saved",
+  "uiRemarksSaved": "Remarks saved",
+  "uiSubscriptionPageConfigSaved": "Subscription page config saved",
+  "uiNoConnectionKeysAvailable": "No connection keys available",
+  "uiShowQRCode": "Show QR code",
+  "uiCopySubscriptionURL": "Copy subscription URL",
+  "uiAccessibleNodesMessage": "Accessible nodes",
+  "uiSubscriptionRequestHistory": "Subscription request history",
+  "uiBandwidthStats": "Bandwidth stats",
+  "uiResetTrafficMessage": "Reset traffic",
+  "uiUsageChart": "Usage chart",
+  "uiConnectionKeysMessage": "Connection keys",
+  "uiHWIDDevices": "HWID devices",
+  "uiNoExternalSquadsYet": "No external squads yet.",
+  "uiMoreActionsMessage": "More actions",
+  "uiAddNodeMessage": "Add node",
+  "uiNoNodesYetAddOneToGetStarted": "No nodes yet. Add one to get started.",
+  "uiCopyKey": "Copy key",
+  "uiAddHost": "Add host",
+  "uiNoHostsConfigured": "No hosts configured.",
+  "uiNoSquadsYetAddOneToGroupInbounds": "No squads yet. Add one to group inbounds.",
+  "uiSelectAll": "Select all",
+  "uiDeselectAll": "Deselect all",
+  "uiUsersOnline": "{count} online",
+  "@uiUsersOnline": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uiMembersCount": "{count} members",
+  "@uiMembersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uiVpnAdded": "VPN \"{name}\" added",
+  "@uiVpnAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "uiFailedToImport": "Failed to import: {error}",
+  "@uiFailedToImport": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "uiKeypairError": "Keypair error: {error}",
+  "@uiKeypairError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "uiByAuthor": "by {author}",
+  "@uiByAuthor": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      }
+    }
+  },
+  "uiDisable": "Disable",
+  "uiNewHost": "New host",
+  "uiConnectToPanel": "Connect to panel",
+  "uiCheckingExistingUsers": "Checking existing users...",
+  "uiUsersAlreadyExistSkippingSetup": "Users already exist — skipping auto-setup.",
+  "uiLoadingConfigProfiles": "Loading config profiles...",
+  "uiLoadingInbounds": "Loading inbounds...",
+  "uiNoInboundsForProfile": "No inbounds found for this profile.",
+  "uiCreatingHost": "Creating host...",
+  "uiHostCreated": "Host created.",
+  "uiLoadingInternalSquads": "Loading internal squads...",
+  "uiCreatingDefaultUser": "Creating default user...",
+  "uiDefaultUserCreated": "Default user created.",
+  "uiSetupComplete": "Setup complete!",
+  "uiUsingProfile": "Using profile: {name}",
+  "@uiUsingProfile": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "uiUsingInbound": "Using inbound: {tag}",
+  "@uiUsingInbound": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
+  "uiUsingSquad": "Using squad: {name}",
+  "@uiUsingSquad": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "uiNothingHereYet": "Nothing here yet.",
+  "uiAddServer": "Add server",
+  "uiCopiedToClipboard": "Copied to clipboard",
+  "uiTools": "Tools",
+  "uiSelectServer": "Select server",
+  "uiChange": "Change",
+  "uiBasic": "Basic",
+  "uiTemplates": "Templates",
+  "uiHWID": "HWID",
+  "uiRemarks": "Remarks",
+  "uiSubPage": "Sub Page",
+  "uiAccordion": "Accordion",
+  "uiVlessRouteIdRange": "VLESS Route ID (0–65535)",
+  "uiNoneParenthesized": "(none)",
+  "uiSecretKeyEnv": "Secret Key (SECRET_KEY)",
+  "uiSquadDeleted": "Squad deleted",
+  "uiNodeEnabled": "Node enabled",
+  "uiNodeDisabled": "Node disabled",
+  "nodeUpdateCurrent": "Current version",
+  "nodeUpdateLatest": "Latest version",
+  "nodeUpdateOtherVersions": "Other versions",
+  "nodeUpdateInvalidVersion": "Enter a version such as 3.4.6.",
+  "nodeUpdateRunning": "Updating node…",
+  "nodeUpdateSucceeded": "Node updated.",
+  "nodeUpdateNotConfirmed": "The new container started, but the panel has not confirmed the node version.",
+  "uiNodeRestarted": "Node restarted",
+  "uiTrafficReset": "Traffic reset",
+  "uiNodeDeleted": "Node deleted",
+  "uiSelectProfile": "Select Profile",
+  "uiProfileDeleted": "Profile deleted",
+  "uiCopyAllContent": "Copy all content",
+  "uiFormatJSON": "Format JSON",
+  "uiPasteFromClipboard": "Paste from clipboard",
+  "uiGenerateKeypair": "Generate Keypair",
+  "uiLoadFromGitHub": "Load from GitHub",
+  "uiSnippetDeleted": "Snippet deleted",
+  "uiSnippetIsValid": "Snippet is valid",
+  "uiSnippetMustBeJSONArray": "Snippet must be a JSON array",
+  "uiHostEnabled": "Host enabled",
+  "uiHostDisabled": "Host disabled",
+  "uiHostDeleted": "Host deleted",
+  "uiExternalSquadDeleted": "External squad deleted",
+  "uiAddAUser": "Add a user",
+  "uiUserDeleted": "User deleted",
+  "uiExpiredUsers": "Expired Users",
+  "uiLimitedUsers": "Limited Users",
+  "uiDisabledUsers": "Disabled Users",
+  "uiEmptyHosts": "Empty Hosts",
+  "uiHwidMaxDevicesExceeded": "HWID Max Devices Exceeded",
+  "uiHwidNotSupported": "HWID Not Supported",
+  "uiAddingAllUsersTo": "Adding all users to \"{name}\"…",
+  "@uiAddingAllUsersTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "uiRemovingAllUsersFrom": "Removing all users from \"{name}\"…",
+  "@uiRemovingAllUsersFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "uiUsersCount": "Users ({count})",
+  "@uiUsersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uiUsedTraffic": "Used: {amount}",
+  "@uiUsedTraffic": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "uiInboundsCount": "{count, plural, one{1 inbound} other{{count} inbounds}}",
+  "@uiInboundsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uiSquadCounts": "{members} members · {inbounds} inbounds",
+  "@uiSquadCounts": {
+    "placeholders": {
+      "members": {
+        "type": "int"
+      },
+      "inbounds": {
+        "type": "int"
+      }
+    }
+  },
+  "uiOnline": "Online",
+  "uiOffline": "Offline",
+  "uiConnectingStatus": "Connecting",
+  "uiUnnamed": "Unnamed",
+  "uiUnknown": "unknown",
+  "speedTest": "Speed Test",
+  "chooseSpeedTest": "Choose a test to run",
+  "tcpPingTestDescription": "Check how quickly servers accept a connection.",
+  "proxyDelayTestDescription": "Measure response time through each proxy.",
+  "downloadSpeedTestDescription": "Download a file from the Site Checker through each proxy and measure the speed. Uses some data.",
+  "deviceLimitReachedLimitMessage": "This account is already in use on {limit} devices, the most your plan allows. To use it here, remove a device you no longer use in “Manage devices”.",
+  "@deviceLimitReachedLimitMessage": {"placeholders": {"limit": {"type": "int"}}},
+  "deviceRemovedCooldownMessage": "This device was removed from your account on another device. It can be added back after {when}.",
+  "@deviceRemovedCooldownMessage": {"placeholders": {"when": {"type": "String"}}},
+  "devicesUsedOfLimit": "{used} of {limit} devices in use",
+  "@devicesUsedOfLimit": {"placeholders": {"used": {"type": "int"}, "limit": {"type": "int"}}},
+  "manageDevicesHint": "Your subscription works on a limited number of devices. Remove a device you no longer use to free its place — a removed device can't be added back for 24 hours.",
+  "removeDeviceTitle": "Remove {name}?",
+  "@removeDeviceTitle": {"placeholders": {"name": {"type": "String"}}},
+  "removeDeviceMessage": "This device will lose access to your subscription and Premium VPNs, and can't be added back to your account for 24 hours.",
+  "removeDeviceConfirm": "Remove",
+  "deviceRemovedSnack": "{name} was removed",
+  "@deviceRemovedSnack": {"placeholders": {"name": {"type": "String"}}},
+  "thisDeviceLabel": "This device",
+  "deviceOverLimitLabel": "No access",
+  "upToDevicesLabel": "Up to {count} devices",
+  "@upToDevicesLabel": {"placeholders": {"count": {"type": "int"}}},
+  "redeemVoucherTrafficQuota": "{gib} GiB of traffic",
+  "@redeemVoucherTrafficQuota": {"placeholders": {"gib": {"type": "String"}}},
+  "redeemVoucherUnlimitedTraffic": "Unlimited traffic",
+  "redeemVoucherValidity": "{days} days from activation",
+  "@redeemVoucherValidity": {"placeholders": {"days": {"type": "int"}}},
+  "redeemVoucherOriginalPriceLabel": "Original price",
+  "redeemVoucherDiscountLabel": "Discount",
+  "redeemVoucherFinalPriceLabel": "You pay",
+  "redeemVoucherFree": "Free",
+  "redeemVoucherNoPaymentNeeded": "No payment needed — this voucher covers the full price.",
+  "redeemVoucherActivated": "Voucher activated!",
+  "voucherErrorInvalidOrExpired": "This voucher code is invalid or has expired.",
+  "voucherErrorAlreadyUsed": "You have already redeemed this voucher.",
+  "voucherErrorCapacityReached": "This offer has reached its maximum number of users.",
+  "voucherErrorActivePaidShared": "You already have an active paid Essential VPN plan, so this offer isn't available for your account.",
+  "voucherErrorCampaignAlreadyClaimed": "You have already received this offer.",
+  "voucherErrorFreeTrialNotEligible": "The free trial is no longer available for this account.",
+  "voucherErrorPlanInactive": "This offer is no longer available.",
+  "voucherErrorRequiresPayment": "This voucher doesn't cover the full price.",
+  "voucherErrorActivationInProgress": "Your activation is already in progress. Please wait a moment and try again.",
+  "deviceNotActiveLabel": "This device isn't active",
+  "deviceNotActiveMessage": "Your subscription is active, but this device doesn't have a place on your account. Free one in Manage devices to use Pro here.",
+  "removeDeviceNeedsCode": "This device was added recently or isn't active yet, so we'll email you a code to confirm.",
+  "removalCodeTitle": "Confirm with email code",
+  "removalCodeSent": "To remove {device}, enter the 6-digit code we sent to {email}.",
+  "@removalCodeSent": {"placeholders": {"device": {"type": "String"}, "email": {"type": "String"}}},
+  "removalCodeSentNoEmail": "To remove {device}, enter the 6-digit code we sent to your account email.",
+  "@removalCodeSentNoEmail": {"placeholders": {"device": {"type": "String"}}},
+  "removalCodeHint": "6-digit code",
+  "removalCodeInvalid": "Incorrect code. {attempts} attempts left.",
+  "@removalCodeInvalid": {"placeholders": {"attempts": {"type": "int"}}},
+  "removalCodeExpired": "This code has expired. Send a new one.",
+  "removalCodeTooMany": "Too many incorrect codes. Send a new one.",
+  "removalCodeTooSoon": "A code was sent less than a minute ago — check your email.",
+  "removalCodeResend": "Send a new code",
+  "removalCodeResendIn": "Send a new code in {seconds}s",
+  "@removalCodeResendIn": {"placeholders": {"seconds": {"type": "int"}}},
+  "removalCodeConfirm": "Remove device",
+  "removalCodeSendFailed": "We couldn't send the code. Please try again.",
+  "certPinTitle": "Verify the server certificate",
+  "certPinExplain": "This server uses a certificate that no authority has signed. To connect safely, check its fingerprint and confirm it is the one the server's administrator gave you.",
+  "certPinFetch": "Get the fingerprint from the server",
+  "certPinFetching": "Contacting the server…",
+  "certPinFailed": "Could not read the certificate",
+  "certPinFingerprint": "Certificate fingerprint (SHA-256)",
+  "certPinCompareLabel": "Fingerprint from the administrator (optional)",
+  "certPinMatch": "Matches the fingerprint you entered",
+  "certPinMismatch": "Does not match the fingerprint you entered. Do not trust this server.",
+  "certPinWarning": "If you did not get the fingerprint from a safe source, someone between you and the server could be answering instead.",
+  "certPinTrust": "Trust this certificate",
+  "certPinNeeded": "Certificate not verified",
+  "certPinFieldLabel": "Pinned certificate (SHA-256)",
+  "certPinFieldHint": "Needed for servers with a self-signed certificate",
+  "certPinFieldInvalid": "Not a valid SHA-256 fingerprint",
+  "certPinFieldFetch": "Get from the server",
+  "certPinSaved": "Certificate saved",
+  "reconnecting": "Reconnecting…",
+  "networkRepairTitle": "Fix network",
+  "networkRepairHint": "If your internet stays blocked after a crash or when the connection service is not working, this removes the leftover protection and restores your network. You may be asked for your password.",
+  "networkRepairDone": "Your network is back to normal.",
+  "networkRepairCleaned": "The leftover protection was removed. Your network is back to normal.",
+  "networkRepairFailed": "Could not fix the network automatically.",
+  "vpnDetailTitle": "Server details",
+  "vpnDetailProtocol": "Protocol",
+  "vpnDetailCategoryFree": "Public server",
+  "vpnDetailCategoryOwn": "Your server",
+  "vpnDetailCategoryPremium": "Premium",
+  "vpnDetailPerformance": "Performance",
+  "vpnDetailServerSpeed": "Server speed",
+  "serverQualityFast": "Fast",
+  "serverQualityMedium": "Medium",
+  "serverQualityWeak": "Weak",
+  "vpnDetailYourLatency": "Your response time",
+  "vpnDetailDownloadSpeed": "Download speed",
+  "siteCheckerKindFile": "File",
+  "vpnDetailNotTested": "Not tested yet",
+  "vpnDetailLastChecked": "Last checked",
+  "vpnDetailTraffic": "Traffic used",
+  "vpnDetailUploaded": "Uploaded",
+  "vpnDetailDownloaded": "Downloaded",
+  "vpnDetailTotal": "Total",
+  "vpnDetailLastUsed": "Last used",
+  "vpnDetailNoTraffic": "Nothing recorded yet. Traffic is counted while you are connected to this server.",
+  "vpnDetailActions": "Actions",
+  "vpnDetailActionShare": "Share",
+  "vpnDetailActionCopyLink": "Copy link",
+  "vpnDetailActionBackup": "Back up to cloud",
+  "vpnDetailActionRemoveBackup": "Remove cloud backup",
+  "vpnDetailManageServer": "Manage server",
+  "vpnDetailNotFound": "This server no longer exists.",
+  "trafficReportTitle": "Traffic report on a local port",
+  "trafficReportHint": "Lets other programs on this device read the traffic counters from a port. The app's own speed display does not depend on it. Applies the next time you connect.",
+  "trafficReportPort": "Report port",
+  "trafficReportPortHint": "1024 – 65535",
+  "trafficReportPortInvalid": "Enter a port between 1024 and 65535",
+  "trafficReportPortInUse": "This port is already used by another setting",
+  "trafficReportAddress": "Available on this device at {address} (Xray StatsService, gRPC)",
+  "@trafficReportAddress": {"placeholders": {"address": {"type": "String"}}},
+  "trafficReportNetworkTitle": "Also allow devices on my network",
+  "trafficReportNetworkHint": "Warning: anyone on your network, for example on the same Wi-Fi, will be able to read your traffic numbers, with no password. Turn this on only on a network you trust. Off: only this device can read them.",
+  "trafficReportAddressNetwork": "Available to devices on your network at this device's address, port {port} (Xray StatsService, gRPC)",
+  "@trafficReportAddressNetwork": {"placeholders": {"port": {"type": "String"}}},
+  "snapPermissionsTitle": "Allow VPN access",
+  "snapPermissionsInstructions": "Snap needs your permission to create the VPN tunnel and configure firewall protection. This setup is required once. Open Terminal, paste the commands below and press Enter. Enter your computer password when sudo asks (nothing appears while you type). Wait for the service restart to finish, then return here and select Check again.",
+  "snapPermissionsStillMissing": "VPN permissions are still missing or could not be checked. Run every command in Terminal, including the service restart, then select Check again.",
+  "snapCopyCommands": "Copy commands",
+  "snapCommandsCopied": "Commands copied",
+  "connectionDiagnosticsTitle": "Connection diagnostics",
+  "connectionDiagnosticsPickerDescription": "Find the best provider, country and DNS for this network.",
+  "connectionDiagnosticsHeading": "Find the best connection for this network",
+  "connectionDiagnosticsPrivacy": "With your consent, the app creates a short-lived test profile and checks secure routes, your Site Checker domains, and DNS/DoH. Response bodies, browsing history, and full URLs are never uploaded. The profile is deleted automatically.",
+  "connectionDiagnosticsPreparing": "Preparing a private diagnostic session…",
+  "connectionDiagnosticsTesting": "Checking providers, DNS and your sites…",
+  "connectionDiagnosticsUploading": "Saving the privacy-safe report…",
+  "connectionDiagnosticsCompleted": "Diagnostic completed.",
+  "connectionDiagnosticsFailed": "Diagnostic could not be completed.",
+  "connectionDiagnosticsSettingsResetTitle": "Your connection settings are blocking the connection",
+  "connectionDiagnosticsSettingsResetBody": "The test connected with the default settings but not with yours. Setting these back to default should let you connect: {settings}.",
+  "connectionDiagnosticsVariantTitle": "Another way to connect works on your network",
+  "connectionDiagnosticsVariantBody": "Your network blocks the normal connection, but splitting the first packets of the connection (TLS Fragment) got through. Apply it to connect this way.",
+  "connectionDiagnosticsApplySettings": "Apply",
+  "connectionDiagnosticsSettingsApplied": "Settings saved. Connect again to use them.",
+  "@connectionDiagnosticsSettingsResetBody": {"placeholders": {"settings": {"type": "String"}}},
+  "connectionDiagnosticsOwnVpnTitle": "v4freedom's VPN is connected",
+  "connectionDiagnosticsOwnVpnBody": "The test needs your direct internet connection, so the VPN will be disconnected first. You can connect again when it is done.",
+  "connectionDiagnosticsDisconnectAndRun": "Disconnect and run",
+  "connectionDiagnosticsOtherVpnTitle": "Another VPN is on",
+  "connectionDiagnosticsOtherVpnBody": "Your device reports another VPN or proxy. It changes what the test sees, so the result may describe that VPN rather than your own internet. For a reliable result, turn it off and run the test again.",
+  "connectionDiagnosticsRunAnyway": "Run anyway",
+  "connectionDiagnosticsVerdictNetworkBlocked": "Your internet provider is cutting the connection to our servers. Try another network (for example mobile data instead of Wi-Fi), or send this result to support.",
+  "connectionDiagnosticsVerdictRejected": "Your device reached our servers, but none of them accepted the connection. This usually comes from the app's connection settings or another program on the device, not from your internet. Restore the default connection settings and try again, or send this result to support.",
+  "connectionDiagnosticsVerdictOtherVpn": "Another VPN or proxy on your device answered instead of our servers, so the routes could not be tested. Turn it off and run the test again.",
+  "connectionDiagnosticsVerdictServersUnreachable": "None of our servers could be reached from your network. Check that your internet works, or try another network.",
+  "connectionDiagnosticsOtherVpnDuringTest": "Another VPN or proxy was active during the test, so the result may describe it rather than your own internet.",
+  "connectionDiagnosticsNoProvider": "No suitable provider was found",
+  "connectionDiagnosticsBestRoute": "Best route: {route}",
+  "@connectionDiagnosticsBestRoute": {"placeholders": {"route": {"type": "String"}}},
+  "connectionDiagnosticsRecommendedDns": "Recommended DNS: {dns}",
+  "@connectionDiagnosticsRecommendedDns": {"placeholders": {"dns": {"type": "String"}}},
+  "connectionDiagnosticsConsentTitle": "Allow diagnostic test?",
+  "connectionDiagnosticsConsentBody": "The report includes test timing, success/failure, ISP, approximate city/country, app/network type and anonymized Site Checker IDs. Your public IP is used once to identify the network and is not stored. Response content and browsing history are never collected.",
+  "connectionDiagnosticsAgreeRun": "Agree and run",
+  "connectionDiagnosticsRunAgain": "Run again",
+  "connectionDiagnosticsStart": "Start diagnostic",
+  "connectionDiagnosticsQuickTitle": "Quick network check",
+  "connectionDiagnosticsQuickDescription": "Check internet, system DNS, public DoH and HTTPS. Results stay on this device.",
+  "connectionDiagnosticsNoLogin": "No login",
+  "connectionDiagnosticsQuickStart": "Run quick check",
+  "connectionDiagnosticsFullTitle": "Full connection diagnostic",
+  "connectionDiagnosticsFullDescription": "Compare secure routes, Site Checker targets and DNS paths. The private report is linked to your account.",
+  "connectionDiagnosticsAccountReady": "Account ready",
+  "connectionDiagnosticsFullStart": "Run full diagnostic",
+  "connectionDiagnosticsQuickRunning": "Checking this network locally…",
+  "connectionDiagnosticsQuickResult": "{successful} of {total} checks passed",
+  "@connectionDiagnosticsQuickResult": {"placeholders": {"successful": {"type": "String"}, "total": {"type": "String"}}},
+  "connectionDiagnosticsNetworkType": "Network: {network}",
+  "@connectionDiagnosticsNetworkType": {"placeholders": {"network": {"type": "String"}}},
+  "connectionDiagnosticsSettingsDescription": "Check secure routes, Site Checker and DNS compatibility.",
+  "connectionDiagnosticsQuality": "Connection quality: {quality}",
+  "@connectionDiagnosticsQuality": {"placeholders": {"quality": {"type": "String"}}},
+  "connectionDiagnosticsQualityExcellent": "Excellent",
+  "connectionDiagnosticsQualityGood": "Good",
+  "connectionDiagnosticsQualityProblem": "Needs attention",
+  "connectionDiagnosticsRouteAdvantage": "The recommended route is {milliseconds} ms faster than the next option.",
+  "@connectionDiagnosticsRouteAdvantage": {"placeholders": {"milliseconds": {"type": "String"}}},
+  "connectionDiagnosticsSiteResult": "{successful} of {total} Site Checker targets are reachable.",
+  "@connectionDiagnosticsSiteResult": {"placeholders": {"successful": {"type": "String"}, "total": {"type": "String"}}},
+  "connectionDiagnosticsFailedChecks": "Failed checks: {count}",
+  "@connectionDiagnosticsFailedChecks": {"placeholders": {"count": {"type": "String"}}},
+  "connectionDiagnosticsKeepSystemDns": "Your system DNS works best for these sites. No change is needed.",
+  "connectionDiagnosticsEnableDoh": "For better access to your sites, enable {dns} DNS-over-HTTPS in Settings.",
+  "@connectionDiagnosticsEnableDoh": {"placeholders": {"dns": {"type": "String"}}},
+  "connectionDiagnosticsInternetProvider": "Internet: {isp} · {location}",
+  "@connectionDiagnosticsInternetProvider": {"placeholders": {"isp": {"type": "String"}, "location": {"type": "String"}}},
+  "vpnOptimizerTitle": "Connection optimizer",
+  "vpnOptimizerDescription": "Test this VPN with your current network and find the most reliable Mux, DNS/DoH and TLS Fragment settings.",
+  "vpnOptimizerApplied": "Applied",
+  "vpnOptimizerStart": "Find the best settings",
+  "vpnOptimizerApply": "Apply recommended settings",
+  "vpnOptimizerReset": "Use app defaults",
+  "vpnOptimizerApplyDialogTitle": "Apply these settings?",
+  "vpnOptimizerApplyDialogBody": "These settings will be used only for this VPN on your device. They produced the best result for this VPN and your current network, but another VPN server may need different settings.",
+  "vpnOptimizerApplyConfirm": "Apply to this VPN",
+  "vpnOptimizerApplySuccess": "The optimized settings are now applied to this VPN.",
+  "vpnOptimizerApplyFailed": "The recommended settings did not pass the final connection check, so nothing was changed.",
+  "vpnOptimizerBetterResult": "A better setup was found",
+  "vpnOptimizerCurrentBest": "Your current settings already work best",
+  "vpnOptimizerSiteAccess": "Site Checker access",
+  "vpnOptimizerMedianResponse": "Median response",
+  "vpnOptimizerImprovement": "Response improvement",
+  "vpnOptimizerTestedAt": "Tested",
+  "vpnOptimizerRecommendedSettings": "Recommended for this VPN",
+  "vpnOptimizerNetworkProfile": "Tested on {network}",
+  "@vpnOptimizerNetworkProfile": {"placeholders": {"network": {"type": "String"}}},
+  "vpnOptimizerDnsCurrent": "current DNS",
+  "vpnOptimizerMuxOn": "Mux on · {connections} TCP",
+  "@vpnOptimizerMuxOn": {"placeholders": {"connections": {"type": "int"}}},
+  "vpnOptimizerMuxOff": "Mux off",
+  "vpnOptimizerDnsValue": "DNS · {dns}",
+  "@vpnOptimizerDnsValue": {"placeholders": {"dns": {"type": "String"}}},
+  "vpnOptimizerFragmentOn": "TLS Fragment on",
+  "vpnOptimizerFragmentOff": "TLS Fragment off",
+  "vpnOptimizerSniffingOn": "Traffic detection on",
+  "vpnOptimizerSniffingOff": "Traffic detection off",
+  "vpnOptimizerStageBaseline": "Measuring the current setup…",
+  "vpnOptimizerStageMux": "Comparing Mux settings…",
+  "vpnOptimizerStageDns": "Checking DNS and DoH providers…",
+  "vpnOptimizerStageFragment": "Checking TLS Fragment and traffic detection…",
+  "vpnOptimizerStageVerification": "Verifying the best result…",
+  "vpnOptimizerStageDownload": "Measuring optional download speed…",
+  "vpnOptimizerStageComplete": "Optimization complete",
+  "vpnOptimizerFailureDisconnect": "Disconnect the active VPN before starting this test.",
+  "vpnOptimizerFailureBusy": "Another connection test is running. Try again when it finishes.",
+  "vpnOptimizerFailureOffline": "Connect to the internet before starting the optimizer.",
+  "vpnOptimizerFailureUnreachable": "This VPN could not open any Site Checker target with the current network.",
+  "vpnOptimizerFailureNetworkChanged": "The network changed during the test. Run it again on one stable network.",
+  "vpnOptimizerFailureUnknown": "The optimizer could not finish this test. Please try again.",
+  "vpnOptimizerRunAgain": "Run optimization again",
+  "vpnOptimizerDownload": "Download",
+  "updateRequiredTitle": "Update required",
+  "updateAvailableTitle": "Update available",
+  "updateRequiredBody": "This version is no longer supported. Update to keep using v4freedom.",
+  "updateAvailableBody": "A new version is ready with improvements and fixes.",
+  "updateWhatsNew": "What's new",
+  "updateNow": "Update now",
+  "updateLater": "Later",
+  "updateSkipVersion": "Skip this version",
+  "updateUpToDate": "You're up to date",
+  "updateRequiredBadge": "REQUIRED",
+  "updateNewBadge": "NEW",
+  "updateChecking": "Checking for updates…",
+  "probeErrTimeout": "Timeout",
+  "probeErrDns": "DNS error",
+  "probeErrRefused": "Refused",
+  "probeErrReset": "Reset",
+  "probeErrTls": "SSL error",
+  "probeErrClosed": "Closed",
+  "probeErrUnreachable": "Unreachable",
+  "probeErrAuth": "Auth failed",
+  "probeErrCanceled": "Canceled",
+  "probeErrShort": "Bad file",
+  "probeErrOther": "Failed",
+  "downloadTestRowLabel": "Download",
+  "resetSettingsTitle": "Restore default settings",
+  "resetSettingsHint": "Puts every connection setting back to its default (DNS, ports, routing, Mux, fragment, per-app, optimizer results). Your account, servers and subscriptions are kept.",
+  "resetSettingsDialogTitle": "Restore default settings?",
+  "resetSettingsDialogBody": "All connection settings go back to their defaults. Your account, servers and subscriptions stay as they are. If you are connected, reconnect afterwards for the change to take effect.",
+  "resetSettingsConfirm": "Restore",
+  "resetSettingsDone": "Settings restored. Reconnect for them to take effect.",
+  "supportTitle": "Support",
+  "supportHeading": "How can we help?",
+  "supportIntro": "Pick the topic of your problem. What you send is used only to answer you.",
+  "supportConnectionTitle": "Connection problem",
+  "supportConnectionDescription": "Connected but nothing loads, slow, or keeps dropping. Send us a report of your connection.",
+  "supportReportPrivacy": "The report holds your app version, device model, connection state, the settings you changed, the recent app logs and a short connection test (whether DNS, websites and your server answer, and how fast). It never holds your server addresses, keys, passwords or the sites you visit.",
+  "supportReportMessageLabel": "What happens? (optional)",
+  "supportReportMessageHint": "For example: it connects, but no app or site opens.",
+  "supportReportSend": "Send to support",
+  "supportReportShare": "Share report file",
+  "supportReportShareHint": "If sending does not work (for example because you cannot connect), share the report file and send it to support on Telegram or by email.",
+  "supportReportSent": "Report sent",
+  "supportReportSentHint": "Give this code to support so they can find your report. It is kept for 90 days.",
+  "supportReportCopyCode": "Copy code",
+  "supportReportCodeCopied": "Code copied",
+  "supportReportRateLimited": "Too many reports were sent from your network. Try again in a few minutes, or share the report file instead.",
+  "supportReportUnreachable": "Could not reach the server. Share the report file instead and send it to support.",
+  "supportReportFailed": "The report could not be sent. Try again, or share the report file instead.",
+  "vpnServiceTunnelRefused": "Android did not let the app start the VPN. Another VPN app may be set to always-on, or the VPN permission was removed. Check the VPN settings of your phone, then connect again.",
+  "vpnServiceTakenOver": "The VPN was disconnected because another VPN app started, or the VPN was turned off in the system settings.",
+  "supportContactTitle": "Contact us",
+  "supportContactDescription": "Write to us by email or on Telegram. If you sent a report, include its code.",
+  "supportContactEmail": "Email",
+  "supportContactTelegram": "Telegram",
+  "supportTelegramCodeCopied": "Code copied. Paste it in the chat with our bot.",
+  "supportEmailUnavailable": "No email app was found. The support address was copied.",
+  "supportTelegramUnavailable": "Telegram could not be opened. The bot's link was copied.",
+  "shareConnectionSubtitle": "Help people in censored regions get online. Your config joins the v4freedom community pool.",
+  "shareConnectionLearnMore": "Learn more",
+  "shareConnectionInfoTitle": "Donating a connection",
+  "shareConnectionInfoWhat": "Only this config is shared. Your account, email and device details are never shared.",
+  "shareConnectionInfoWho": "People in censored regions using v4freedom can connect through it for free.",
+  "shareConnectionInfoCost": "Others will use your server's bandwidth, and heavy use may get it noticed and blocked sooner.",
+  "shareConnectionInfoPrivate": "Leave this off to keep the config private to you.",
+  "shareConnectionThanks": "Thank you for helping keep the internet free 💜",
+  "shareStatusTitle": "Sharing",
+  "shareStatusQueued": "Waiting to be sent",
+  "shareStatusSent": "Sent. It is added to the list once it passes our checks.",
+  "shareStatusRetrying": "Couldn't send yet. Trying again automatically.",
+  "shareStatusRateLimited": "Too many servers were shared just now. Trying again later.",
+  "shareStatusFailed": "This config can't be shared.",
+  "saveToCloudSubtitle": "Sync this config across your devices.",
+  "privacyChoices": "Privacy choices",
+  "siteCheckDetailedLogs": "Detailed connection test logs",
+  "siteCheckDetailedLogsHint": "For troubleshooting until the app closes.",
+  "settingsAutoTestHint": "Find the fastest VPNs automatically.",
+  "settingsAutoSwitchHint": "Switch to another VPN if the current one fails.",
+  "settingsHttpResponseHint": "How long to wait for a website to respond.",
+  "settingsDownloadHint": "Time allowed for the test download.",
+  "settingsMinServersHint": "Fewest servers to test (1–50).",
+  "settingsMaxServersHint": "Most servers to test (1–500).",
+  "speedTestParallelism": "Tests at once",
+  "speedTestParallelismHint": "Servers tested through a tunnel at the same time. 0 is automatic: 3 on phones, 6 on computers, always 1 while you are connected. The most you can set is 3 on phones and 6 on computers.",
+  "settingsSubscriptions": "Subscriptions",
+  "settingsSubscriptionIntervalHint": "How often subscriptions refresh.",
+  "settingsRemoveFailedVpnsHint": "Remove VPNs from the subscription if they fail the speed test.",
+  "settingsSecondsUnit": "sec",
+  "settingsMinutesUnit": "min",
+  "siteCheckerWebsiteTimeoutHelp": "If a website needs more time to respond, increase HTTP response timeout in Settings → Speed Test.",
+  "siteCheckerFileTimeoutHelp": "If a file needs more time to download, increase Download timeout in the same place.",
+  "systemProxy": "System proxy",
+  "connectionMode": "Connection mode",
+  "modeVpnHint": "Every app on this device goes through the tunnel.",
+  "modeProxyHint": "Apps connect with an address and a port.",
+  "modeSystemProxyHint": "Sets your system's proxy while connected.",
+  "modeLockedWhileConnected": "Disconnect to change the mode.",
+  "connectionSharing": "Connection sharing",
+  "connectionSharingHint": "Lets other devices on your network use this connection.",
+  "connectApps": "How to connect apps",
+  "otherDevicesLabel": "Other devices",
+  "proxyStepOpenSettings": "Open the app's proxy settings",
+  "proxyStepChoose": "Choose {protocol}",
+  "@proxyStepChoose": {"placeholders": {"protocol": {"type": "String"}}},
+  "proxyStepEnter": "Enter the values below · tap to copy",
+  "proxyStepKeepConnected": "Keep v4freedom connected",
+  "proxyServerLabel": "Server",
+  "proxyNoPassword": "No password",
+  "proxySetPassword": "Set password",
+  "proxyPasswordTitle": "Proxy password",
+  "proxyPasswordHintLocal": "Leave empty for no password.",
+  "proxyPasswordHintLan": "Leave empty to make a new password.",
+  "lanRequireAuth": "Require user name and password",
+  "lanNoAuthWarningTitle": "Turn off the password?",
+  "lanNoAuthWarningBody": "Any device on this network will be able to use your connection and your data without a password, and what they do online will come from your connection. Do this only on a network you trust, such as your own hotspot.",
+  "lanNoAuthWarningConfirm": "Turn off password",
+  "lanNoAuthActive": "No password: any device on this network can connect. Use it only on a network you trust.",
+  "telegramLink": "Telegram link",
+  "fullLink": "Full link",
+  "extensionLink": "v4freedom extension link",
+  "sameNetworkOnly": "{protocol} · same network only",
+  "@sameNetworkOnly": {"placeholders": {"protocol": {"type": "String"}}},
+  "turnOnSharing": "Turn on sharing",
+  "noNetworkAddress": "Connect to Wi-Fi or Ethernet to share this connection.",
+  "appliesNextConnection": "Applies the next time you connect.",
+  "proxyPortInvalid": "Enter a port from 1024 to 65535.",
+  "shareConfigTitle": "Share as",
+  "shareConfigText": "Config text",
+  "shareConfigFile": "Config file (.v4f)",
+  "configFileSaved": "Saved to",
+  "shareFailed": "Could not share the file.",
+  "macosExtensionApprovalTitle": "Allow the v4freedom network extension",
+  "macosExtensionApprovalBody": "To connect, macOS needs your approval once.\n\nOpen System Settings → General → Login Items & Extensions → Network Extensions (on macOS 13 and 14: Privacy & Security) and turn on v4freedom. Then press Connect again.",
+  "macosExtensionOpenSettings": "Open System Settings",
+  "macosMoveToApplicationsTitle": "Move v4freedom to Applications",
+  "macosMoveToApplicationsBody": "v4freedom must be in the Applications folder to set up its VPN. Drag it there from the disk image or Downloads, then open it again.",
+  "macosExtensionFailedTitle": "Could not set up the VPN extension",
+  "macosExtensionFailedBody": "The network extension could not be activated. Restart v4freedom and try again.\n\nDetails: {details}",
+  "@macosExtensionFailedBody": {"placeholders": {"details": {"type": "String"}}},
+  "adRewardScreenTitle": "Free data",
+  "adRewardHeading": "Get {size} of free data",
+  "@adRewardHeading": {"placeholders": {"size": {"type": "String"}}},
+  "adRewardSubheading": "Watch {count} short ads and we'll add the data to your free plan.",
+  "@adRewardSubheading": {"placeholders": {"count": {"type": "int"}}},
+  "adRewardProgress": "{done} of {total} ads watched",
+  "@adRewardProgress": {"placeholders": {"done": {"type": "int"}, "total": {"type": "int"}}},
+  "adRewardWatchButton": "Watch ad {step} of {total}",
+  "@adRewardWatchButton": {"placeholders": {"step": {"type": "int"}, "total": {"type": "int"}}},
+  "adRewardLoading": "Getting things ready…",
+  "adRewardPlaying": "Playing the ad…",
+  "adRewardVerifying": "Confirming your ad…",
+  "adRewardClaiming": "Adding your data…",
+  "adRewardDoneTitle": "Data added",
+  "adRewardDoneBody": "{size} was added to your plan. It can take a minute to show up.",
+  "@adRewardDoneBody": {"placeholders": {"size": {"type": "String"}}},
+  "adRewardDoneButton": "Done",
+  "adRewardUnavailable": "Free data from ads isn't available right now. Please try again later.",
+  "adRewardNotEligible": "This account can't earn data with ads.",
+  "adRewardDailyCap": "You've already claimed today's free data. Come back tomorrow.",
+  "adRewardErrorNetwork": "Couldn't reach the server. Check your connection and try again.",
+  "adRewardErrorExpired": "This attempt timed out. Please start again.",
+  "adRewardMsgNotCompleted": "Watch the ad to the end for it to count.",
+  "adRewardMsgUnavailable": "No ad is available right now. Try again in a moment.",
+  "adRewardMsgNotCounted": "We couldn't confirm that ad yet. Please try again.",
+  "adRewardRetry": "Try again",
+  "adRewardOfferTitle": "Out of data?",
+  "adRewardOfferBody": "Watch a few short ads and get free extra data.",
+  "adRewardOfferButton": "Get free data",
+  "adRewardOnPhoneBody": "Watch a few short ads in the v4freedom app on your phone, signed in with this account. The free data you get works here too.",
+  "adRewardOnPhoneButton": "Get the mobile app",
+  "adRewardTrialEndedWatchAds": "Watch ads for free data",
+  "globalDirectWarningTitle": "Nothing will go through the VPN",
+  "globalDirectWarningBody": "Global direct sends all your traffic straight to the internet, so you are not protected and blocked sites stay blocked. Switch to Global Proxy to use the VPN.",
+  "globalDirectWarningAction": "Switch to Global Proxy",
+  "domesticDnsServerHint": "Only used for sites of the country chosen in Region. These lookups go out directly, not through the VPN. Change it only if it does not work on your network.",
+  "authErrorEmailExists": "This email is already registered. Please log in instead.",
+  "authErrorInvalidCredentials": "Incorrect email or password.",
+  "authErrorEmailNotConfirmed": "Your email is not confirmed yet. Check your inbox for the confirmation link.",
+  "authErrorWeakPassword": "This password is too weak. Choose a longer one with letters and numbers.",
+  "authErrorInvalidEmail": "This email address is not valid.",
+  "authErrorRateLimited": "Too many attempts. Please wait a few minutes and try again.",
+  "authErrorNetwork": "Can't reach the server. Check your internet connection and try again.",
+  "authErrorServer": "The service had a problem. Please try again in a moment.",
+  "authErrorSessionExpired": "Your session has expired. Please log in again.",
+  "authErrorLinkInvalid": "This link is invalid or has expired. Please request a new one.",
+  "authErrorGeneric": "Something went wrong. Please try again.",
+  "connectPreparing": "Getting ready…",
+  "connectSearching": "Finding the best server…",
+  "connectSearchingSlow": "Slow network, still searching…",
+  "connectEstablishing": "Connecting…",
+  "connectVerifying": "Checking the connection…",
+  "connectFailTitle": "Could not connect",
+  "connectFailNoInternet": "Your device has no internet connection. Check your network and try again.",
+  "connectFailNoServers": "There is no server to connect to. Add a server or refresh the list.",
+  "connectFailNoneReachable": "No server answered. Try again, or change the connection mode in settings.",
+  "connectFailSites": "No server could open all of your Site Checker sites, so none was good enough.",
+  "connectFailSitesListIntro": "These sites failed:",
+  "connectFailSitesHint": "A site that fails on every server may be blocked or down on your network.",
+  "connectFailServer": "This server could not be reached. Try again, or let v4freedom pick the best server.",
+  "connectFailServerUnverified": "This server connected, but it could not open the test sites or was too slow. Let v4freedom pick the best server, or connect to this one anyway.",
+  "connectFailClose": "Close",
+  "connectFailGeneric": "The servers tried did not carry traffic. Try again in a moment.",
+  "connectTryAgain": "Try again",
+  "connectAutomatically": "Connect automatically",
+  "connectAnyway": "Connect anyway",
+  "connectOpenSiteChecker": "Open Site Checker",
+  "connectSwitched": "Switched to another server because the last one slowed down.",
+  "connectPoorQuality": "The connection keeps getting slow. Your network may be weak.",
+  "quicPolicyLabel": "QUIC (HTTP/3) in the tunnel",
+  "quicPolicyHint": "When blocked, apps use TCP instead; your connection to the server is not affected. Automatic blocks it on iOS, where the VPN has little memory, and allows it elsewhere.",
+  "quicPolicyAutomatic": "Automatic",
+  "quicPolicyBlock": "Block",
+  "quicPolicyAllow": "Allow",
+  "quicPolicyAllowIosWarning": "On iOS, allowing QUIC can make the VPN disconnect under heavy use.",
+  "connectionHintsTitle": "Hints for your connection",
+  "connectionHintsSubtitle": "From your recent connections and diagnostics",
+  "connectionHintOtherVpn": "Another VPN, proxy or network filter is running next to v4freedom. Turn it off completely, then connect again.",
+  "connectionHintSettingsBreak": "Some connection settings you changed ({keys}) stop the connection.",
+  "@connectionHintSettingsBreak": {"placeholders": {"keys": {"type": "String"}}},
+  "connectionHintAntiDpi": "Your network blocks the normal handshake. TLS Fragment gets through.",
+  "connectionHintNetworkFiltering": "Your internet provider filters VPN connections, so they drop on and off. Another network (mobile data instead of Wi-Fi) often works better.",
+  "connectionHintDns": "Name lookups fail on your network. A DNS-over-HTTPS provider ({provider}) fixes it.",
+  "@connectionHintDns": {"placeholders": {"provider": {"type": "String"}}},
+  "connectionHintVpnMode": "Connections work in our test but fail in VPN mode on this device. Try Proxy mode; if that works, turn IPv6 off and close other firewall or filter apps.",
+  "connectionHintSlow": "Your connection is up but slow. A server in a nearer country is usually faster.",
+  "connectionHintSlowConnect": "Connecting takes long because several servers time out first. Picking a server that works for you is faster than automatic selection.",
+  "connectionHintBetterProtocol": "On your internet provider {protocol} works best.",
+  "@connectionHintBetterProtocol": {"placeholders": {"protocol": {"type": "String"}}},
+  "connectionHintOutdatedApp": "A newer v4freedom ({version}) is available with connection fixes.",
+  "@connectionHintOutdatedApp": {"placeholders": {"version": {"type": "String"}}},
+  "connectionHintRunDiagnostic": "Run the full diagnostic below once: it shows exactly what your network lets through.",
+  "connectionHintServerUnreachable": "One of your servers is not reachable from your network. Pick another server or country.",
+  "connectionHintHealthy": "Your recent connections look healthy.",
+  "connectionHintNoData": "No recent connection yet. Connect once, then come back here.",
+  "connectionHintApplied": "Applied. Reconnect to use it.",
+  "connectionHintActionApplyVariant": "Turn on TLS Fragment",
+  "connectionHintActionResetSettings": "Reset these settings",
+  "connectionHintActionSetDoh": "Use {provider} DNS",
+  "@connectionHintActionSetDoh": {"placeholders": {"provider": {"type": "String"}}},
+  "connectionHintActionDisableMux": "Turn Mux off",
+  "connectionHintActionSetModeProxy": "Switch to Proxy mode",
+  "connectionHintActionDisableIpv6": "Turn IPv6 off",
+  "statusTapToConnect": "Tap to connect",
+  "statusProtected": "Protected",
+  "statusConnecting": "Connecting…",
+  "statusDisconnecting": "Disconnecting…",
+  "statusConnectionFailed": "Connection failed",
+  "freeConfigsFirefoxTitle": "Firefox",
+  "freeConfigsFirefoxDesc": "Mozilla's free VPN with your own Mozilla account",
+  "freeConfigsFirefoxConsent": "This uses Mozilla's free service with your own account and is subject to Mozilla's terms. v4freedom is not affiliated with Mozilla. Each account gets 50 GB a month, and UDP traffic such as voice calls is not carried.",
+  "freeConfigsFirefoxTagQuota": "50 GB",
+  "freeConfigsFirefoxTagExperimental": "Experimental",
+  "firefoxSignInTitle": "Sign in with Mozilla",
+  "firefoxEmailLabel": "Email",
+  "firefoxPasswordLabel": "Password",
+  "firefoxPasswordNotStored": "Your password is not stored.",
+  "firefoxNoAccount": "I don't have an account",
+  "firefoxCodeEmailHint": "Enter the code Mozilla sent to {email}.",
+  "@firefoxCodeEmailHint": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "firefoxCodeTotpHint": "Enter the code from your authenticator app.",
+  "firefoxUnblockHint": "Mozilla sent a code to {email} to allow this sign-in. Enter it below.",
+  "@firefoxUnblockHint": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "firefoxCodeLabel": "Code",
+  "firefoxConfirm": "Confirm",
+  "firefoxCaptchaTitle": "Security check",
+  "firefoxCaptchaHint": "Mozilla asks for a quick check. Type the characters in the image.",
+  "firefoxCaptchaBroken": "The image couldn't be shown. Close this and try the sign-in again.",
+  "firefoxAddedTitle": "Added",
+  "firefoxAddedBody": "Firefox is now in your VPNs. Each account has 50 GB a month.",
+  "firefoxErrorWrongPassword": "Wrong email or password.",
+  "firefoxErrorUnknownAccount": "There is no Mozilla account with this email.",
+  "firefoxErrorInvalidCode": "The code is wrong or has expired.",
+  "firefoxErrorTooManyAttempts": "Too many attempts. Wait a while and try again.",
+  "firefoxErrorChallenge": "Mozilla asked for an extra check that can't be done here. Try again later, or connect through another config first.",
+  "firefoxErrorRegion": "Mozilla doesn't serve your network. Connect through another config, then try again.",
+  "firefoxErrorNetwork": "Couldn't reach Mozilla. Connect through another config, then try again.",
+  "firefoxErrorOther": "Mozilla refused the sign-in. Try again later.",
+  "firefoxManageTitle": "Firefox",
+  "firefoxLocation": "Location",
+  "firefoxLocationAuto": "Automatic (best)",
+  "firefoxConnection": "Connection",
+  "firefoxAccounts": "Accounts",
+  "firefoxAddAccount": "Add another account",
+  "firefoxQuotaUsage": "{used} of {limit} used",
+  "@firefoxQuotaUsage": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "firefoxQuotaResets": "Resets on {date}",
+  "@firefoxQuotaResets": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "firefoxQuotaUnknown": "Usage isn't available yet",
+  "firefoxQuotaUnlimited": "No limit",
+  "firefoxRemoveAccount": "Remove account",
+  "firefoxOpenInVpns": "Open in your VPNs",
+  "firefoxAppliesNextConnection": "Applies from the next connection.",
+  "firefoxMultiAccountHint": "When one account's quota runs out, the next one is used.",
+  "firefoxUsageTitle": "Mozilla data usage",
+  "@firefoxUsageTitle": {
+    "description": "Title of the card on a Firefox entry's detail page that shows how much of each Mozilla account's monthly data is used."
+  },
+  "socialOrContinueWith": "or continue with",
+  "socialContinueWithGoogle": "Continue with Google",
+  "socialContinueWithApple": "Continue with Apple",
+  "socialContinueWithMicrosoft": "Continue with Microsoft",
+  "socialAppleHint": "Already have an account? Sign in with email first, then link Apple in Profile.",
+  "authErrorSocialUnreachable": "Couldn't reach the sign-in page. Connect to a VPN first, or sign in with email.",
+  "authErrorSocialEmailExists": "An account with this email already exists. Sign in with email, then link this sign-in method in Profile > Linked accounts.",
+  "authErrorIdentityAlreadyLinked": "This sign-in is already linked to another v4freedom account.",
+  "authErrorLastIdentity": "You can't remove your only way to sign in.",
+  "authErrorPasswordRequiredToUnlink": "Set a password first, so you can still sign in after removing this.",
+  "linkedAccountLinked": "Linked",
+  "linkedAccountNotLinked": "Not linked",
+  "linkAction": "Link",
+  "unlinkAction": "Unlink",
+  "unlinkProviderTitle": "Unlink {provider}?",
+  "@unlinkProviderTitle": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "unlinkProviderMessage": "You won't be able to sign in with {provider} until you link it again.",
+  "@unlinkProviderMessage": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "setPasswordAction": "Set password",
+  "passwordSetDone": "Password set.",
+  "signInMethodsTitle": "Sign-in methods",
+  "emailPasswordMethod": "Email and password",
+  "passwordNotSet": "Not set",
+  "setAction": "Set",
+  "onlySignInMethodNote": "Your only way to sign in",
+  "setPasswordFirstNote": "Set a password before removing this",
+  "setPasswordEmailHint": "You'll sign in with: {email}",
+  "@setPasswordEmailHint": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "httpProxyTls": "Use TLS (https://)",
+  "@httpProxyTls": {
+    "description": "Switch in the HTTP proxy form: connect over TLS"
+  },
+  "httpProxyTlsSubtitle": "Connect to the proxy over TLS. Leave off for a plain http:// proxy.",
+  "@httpProxyTlsSubtitle": {
+    "description": "Subtitle of the TLS switch in the HTTP proxy form"
+  },
+  "httpProxySniHint": "Leave empty to use the address",
+  "@httpProxySniHint": {
+    "description": "Hint of the SNI field in the HTTP proxy form"
+  },
+  "httpProxySkipCertVerify": "Skip certificate verification",
+  "@httpProxySkipCertVerify": {
+    "description": "Switch in the HTTP proxy form: skip TLS certificate verification"
+  },
+  "httpProxySkipCertVerifySubtitle": "Only for a proxy with a self-signed certificate: the connection is no longer checked.",
+  "@httpProxySkipCertVerifySubtitle": {
+    "description": "Subtitle of the skip-verification switch"
+  },
+  "shareProxyLink": "Proxy link (http/https)",
+  "@shareProxyLink": {
+    "description": "Share sheet option: share an HTTP proxy server as its http(s):// link"
+  },
+  "premiumVpnCountryServerCount": "{count, plural, one{1 server} other{{count} servers}}",
+  "@premiumVpnCountryServerCount": {
+    "description": "Under a country in the Premium VPN servers list that holds several servers (cities or protocols) shown as one row",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rtWhatGoesThrough": "What goes through the VPN",
+  "@rtWhatGoesThrough": {
+    "description": "Routing settings: rtWhatGoesThrough"
+  },
+  "rtModeAllTitle": "Everything",
+  "@rtModeAllTitle": {
+    "description": "Routing settings: rtModeAllTitle"
+  },
+  "rtModeAllHint": "All traffic goes through the VPN.",
+  "@rtModeAllHint": {
+    "description": "Routing settings: rtModeAllHint"
+  },
+  "rtModeLocalTitle": "Everything except local sites",
+  "@rtModeLocalTitle": {
+    "description": "Routing settings: rtModeLocalTitle"
+  },
+  "rtModeLocalHint": "Sites and IPs of one country go direct: faster, and they see your real location.",
+  "@rtModeLocalHint": {
+    "description": "Routing settings: rtModeLocalHint"
+  },
+  "rtModeSelectedTitle": "Only what I choose",
+  "@rtModeSelectedTitle": {
+    "description": "Routing settings: rtModeSelectedTitle"
+  },
+  "rtModeSelectedHint": "Only the sites, services and apps you set to “Through VPN” use it; everything else goes direct.",
+  "@rtModeSelectedHint": {
+    "description": "Routing settings: rtModeSelectedHint"
+  },
+  "rtDirectCountry": "Direct: {country}",
+  "@rtDirectCountry": {
+    "description": "Routing settings: rtDirectCountry",
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "rtChange": "Change",
+  "@rtChange": {
+    "description": "Routing settings: rtChange"
+  },
+  "rtSuggestedCountry": "Send sites in {country} direct? It is your device's region; you can pick another country.",
+  "@rtSuggestedCountry": {
+    "description": "Routing settings: rtSuggestedCountry",
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "rtUseCountry": "Use it",
+  "@rtUseCountry": {
+    "description": "Routing settings: rtUseCountry"
+  },
+  "rtOtherCountry": "Another country",
+  "@rtOtherCountry": {
+    "description": "Routing settings: rtOtherCountry"
+  },
+  "rtSelectedEmptyWarning": "Nothing is set to go through the VPN yet, so the VPN changes nothing. Add sites or apps that should use it.",
+  "@rtSelectedEmptyWarning": {
+    "description": "Routing settings: rtSelectedEmptyWarning"
+  },
+  "rtAddSites": "Add sites",
+  "@rtAddSites": {
+    "description": "Routing settings: rtAddSites"
+  },
+  "rtLanDirect": "Local network direct",
+  "@rtLanDirect": {
+    "description": "Routing settings: rtLanDirect"
+  },
+  "rtLanDirectHint": "Printers, TVs and your router stay reachable while connected.",
+  "@rtLanDirectHint": {
+    "description": "Routing settings: rtLanDirectHint"
+  },
+  "rtGroupApps": "Apps",
+  "@rtGroupApps": {
+    "description": "Routing settings: rtGroupApps"
+  },
+  "rtGroupSites": "Sites and IPs",
+  "@rtGroupSites": {
+    "description": "Routing settings: rtGroupSites"
+  },
+  "rtGroupBlocking": "Blocking",
+  "@rtGroupBlocking": {
+    "description": "Routing settings: rtGroupBlocking"
+  },
+  "rtGroupAdvanced": "Advanced",
+  "@rtGroupAdvanced": {
+    "description": "Routing settings: rtGroupAdvanced"
+  },
+  "rtAppRules": "App rules",
+  "@rtAppRules": {
+    "description": "Routing settings: rtAppRules"
+  },
+  "rtAppRulesOff": "Off: every app follows the choice above",
+  "@rtAppRulesOff": {
+    "description": "Routing settings: rtAppRulesOff"
+  },
+  "rtAppRulesSummary": "Direct: {direct} · Through VPN: {vpn} · Other apps: {other}",
+  "@rtAppRulesSummary": {
+    "description": "Routing settings: rtAppRulesSummary",
+    "placeholders": {
+      "direct": {
+        "type": "int"
+      },
+      "vpn": {
+        "type": "int"
+      },
+      "other": {
+        "type": "String"
+      }
+    }
+  },
+  "rtAppRulesVpnModeOnly": "App rules work in VPN mode only.",
+  "@rtAppRulesVpnModeOnly": {
+    "description": "Routing settings: rtAppRulesVpnModeOnly"
+  },
+  "rtUseAppRules": "Use app rules",
+  "@rtUseAppRules": {
+    "description": "Routing settings: rtUseAppRules"
+  },
+  "rtUseAppRulesHint": "Choose for each app whether it uses the VPN.",
+  "@rtUseAppRulesHint": {
+    "description": "Routing settings: rtUseAppRulesHint"
+  },
+  "rtOtherApps": "Other apps",
+  "@rtOtherApps": {
+    "description": "Routing settings: rtOtherApps"
+  },
+  "rtOtherAppsHint": "Apps without a rule",
+  "@rtOtherAppsHint": {
+    "description": "Routing settings: rtOtherAppsHint"
+  },
+  "rtMyAppRules": "My app rules",
+  "@rtMyAppRules": {
+    "description": "Routing settings: rtMyAppRules"
+  },
+  "rtNoAppRules": "No app rules yet",
+  "@rtNoAppRules": {
+    "description": "Routing settings: rtNoAppRules"
+  },
+  "rtNoAppRulesHint": "Add apps and choose for each one: through the VPN or direct.",
+  "@rtNoAppRulesHint": {
+    "description": "Routing settings: rtNoAppRulesHint"
+  },
+  "rtNothingInVpnWarning": "Other apps go direct and no app is set to go through the VPN, so nothing uses it.",
+  "@rtNothingInVpnWarning": {
+    "description": "Routing settings: rtNothingInVpnWarning"
+  },
+  "rtSameAsDefaultHint": "Dimmed rules match “Other apps”, so they change nothing.",
+  "@rtSameAsDefaultHint": {
+    "description": "Routing settings: rtSameAsDefaultHint"
+  },
+  "rtBankingSuggestion": "Found {count} banking or payment apps ({names}). They often refuse foreign IPs. Send them direct?",
+  "@rtBankingSuggestion": {
+    "description": "Routing settings: rtBankingSuggestion",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "rtBankingSuggestionAction": "Send direct",
+  "@rtBankingSuggestionAction": {
+    "description": "Routing settings: rtBankingSuggestionAction"
+  },
+  "rtAddApps": "Add apps",
+  "@rtAddApps": {
+    "description": "Routing settings: rtAddApps"
+  },
+  "rtAddAppsCount": "{count, plural, one{Add 1 app} other{Add {count} apps}}",
+  "@rtAddAppsCount": {
+    "description": "Routing settings: rtAddAppsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rtAddAs": "Add as",
+  "@rtAddAs": {
+    "description": "Routing settings: rtAddAs"
+  },
+  "rtUserApps": "Installed",
+  "@rtUserApps": {
+    "description": "Routing settings: rtUserApps"
+  },
+  "rtSystemApps": "System",
+  "@rtSystemApps": {
+    "description": "Routing settings: rtSystemApps"
+  },
+  "rtHasRule": "Has a rule; adding replaces it",
+  "@rtHasRule": {
+    "description": "Routing settings: rtHasRule"
+  },
+  "rtPickProgram": "Choose a program",
+  "@rtPickProgram": {
+    "description": "Routing settings: rtPickProgram"
+  },
+  "rtTypeProgramName": "Type a program name",
+  "@rtTypeProgramName": {
+    "description": "Routing settings: rtTypeProgramName"
+  },
+  "rtDesktopAppHint": "A rule matches the program by file name (e.g. telegram.exe) or by full path.",
+  "@rtDesktopAppHint": {
+    "description": "Routing settings: rtDesktopAppHint"
+  },
+  "rtThroughVpn": "Through VPN",
+  "@rtThroughVpn": {
+    "description": "Routing settings: rtThroughVpn"
+  },
+  "rtDirect": "Direct",
+  "@rtDirect": {
+    "description": "Routing settings: rtDirect"
+  },
+  "rtBlocked": "Blocked",
+  "@rtBlocked": {
+    "description": "Routing settings: rtBlocked"
+  },
+  "rtMyRules": "My rules",
+  "@rtMyRules": {
+    "description": "Routing settings: rtMyRules"
+  },
+  "rtMyRulesEmpty": "Sites, IPs, countries and services that go through the VPN, go direct or are blocked",
+  "@rtMyRulesEmpty": {
+    "description": "Routing settings: rtMyRulesEmpty"
+  },
+  "rtMyRulesSummary": "Through VPN: {vpn} · Direct: {direct} · Blocked: {block}",
+  "@rtMyRulesSummary": {
+    "description": "Routing settings: rtMyRulesSummary",
+    "placeholders": {
+      "vpn": {
+        "type": "int"
+      },
+      "direct": {
+        "type": "int"
+      },
+      "block": {
+        "type": "int"
+      }
+    }
+  },
+  "rtCountriesTab": "Countries & services",
+  "@rtCountriesTab": {
+    "description": "Routing settings: rtCountriesTab"
+  },
+  "rtRuleOrder": "Order: blocked first, then direct, then through VPN.",
+  "@rtRuleOrder": {
+    "description": "Routing settings: rtRuleOrder"
+  },
+  "rtTabVpnHint": "These always go through the VPN, even with “Only what I choose”.",
+  "@rtTabVpnHint": {
+    "description": "Routing settings: rtTabVpnHint"
+  },
+  "rtTabDirectHint": "These skip the VPN and use your own connection.",
+  "@rtTabDirectHint": {
+    "description": "Routing settings: rtTabDirectHint"
+  },
+  "rtTabBlockHint": "These never open.",
+  "@rtTabBlockHint": {
+    "description": "Routing settings: rtTabBlockHint"
+  },
+  "rtTabListsHint": "Whole countries (by IP) and services (lists of their sites), each through the VPN, direct or blocked.",
+  "@rtTabListsHint": {
+    "description": "Routing settings: rtTabListsHint"
+  },
+  "rtNoRules": "No rules yet",
+  "@rtNoRules": {
+    "description": "Routing settings: rtNoRules"
+  },
+  "rtCountriesHint": "Add a country or a service such as Telegram or YouTube.",
+  "@rtCountriesHint": {
+    "description": "Routing settings: rtCountriesHint"
+  },
+  "rtAddMany": "Add many at once",
+  "@rtAddMany": {
+    "description": "Routing settings: rtAddMany"
+  },
+  "rtAddManyHint": "One site or IP per line",
+  "@rtAddManyHint": {
+    "description": "Routing settings: rtAddManyHint"
+  },
+  "rtAddManyResult": "Added {added}, skipped {skipped}",
+  "@rtAddManyResult": {
+    "description": "Routing settings: rtAddManyResult",
+    "placeholders": {
+      "added": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "rtExportList": "Copy the list",
+  "@rtExportList": {
+    "description": "Routing settings: rtExportList"
+  },
+  "rtExportCopied": "List copied",
+  "@rtExportCopied": {
+    "description": "Routing settings: rtExportCopied"
+  },
+  "rtFilterPopular": "Popular",
+  "@rtFilterPopular": {
+    "description": "Routing settings: rtFilterPopular"
+  },
+  "rtFilterCountries": "Countries",
+  "@rtFilterCountries": {
+    "description": "Routing settings: rtFilterCountries"
+  },
+  "rtFilterServices": "Services",
+  "@rtFilterServices": {
+    "description": "Routing settings: rtFilterServices"
+  },
+  "rtBlockAdsHint": "Ad and ad-tracking sites don't load.",
+  "@rtBlockAdsHint": {
+    "description": "Routing settings: rtBlockAdsHint"
+  },
+  "rtBlockAdult": "Block adult sites",
+  "@rtBlockAdult": {
+    "description": "Routing settings: rtBlockAdult"
+  },
+  "rtBlockAdultHint": "Adult websites don't load.",
+  "@rtBlockAdultHint": {
+    "description": "Routing settings: rtBlockAdultHint"
+  },
+  "rtDomainMatching": "Domain matching",
+  "@rtDomainMatching": {
+    "description": "Routing settings: rtDomainMatching"
+  },
+  "rtDomainAsIs": "Domain only (faster)",
+  "@rtDomainAsIs": {
+    "description": "Routing settings: rtDomainAsIs"
+  },
+  "rtDomainIpIfNonMatch": "Domain, then IP (recommended)",
+  "@rtDomainIpIfNonMatch": {
+    "description": "Routing settings: rtDomainIpIfNonMatch"
+  },
+  "rtDomainIpOnDemand": "Always IP (more precise, slower)",
+  "@rtDomainIpOnDemand": {
+    "description": "Routing settings: rtDomainIpOnDemand"
+  },
+  "rtDomainAsIsWarning": "With “Domain only”, country and IP rules don't apply to sites opened by name.",
+  "@rtDomainAsIsWarning": {
+    "description": "Routing settings: rtDomainAsIsWarning"
+  },
+  "rtAutoUpdateData": "Update routing data automatically",
+  "@rtAutoUpdateData": {
+    "description": "Routing settings: rtAutoUpdateData"
+  },
+  "rtAutoUpdateDataHint": "Weekly, on Wi-Fi only.",
+  "@rtAutoUpdateDataHint": {
+    "description": "Routing settings: rtAutoUpdateDataHint"
+  },
+  "rtRouteTester": "Route tester",
+  "@rtRouteTester": {
+    "description": "Routing settings: rtRouteTester"
+  },
+  "rtRouteTesterHint": "See whether a site goes through the VPN, goes direct or is blocked, and why.",
+  "@rtRouteTesterHint": {
+    "description": "Routing settings: rtRouteTesterHint"
+  },
+  "rtTest": "Test",
+  "@rtTest": {
+    "description": "Routing settings: rtTest"
+  },
+  "rtMatched": "Matched: {rule}",
+  "@rtMatched": {
+    "description": "Routing settings: rtMatched",
+    "placeholders": {
+      "rule": {
+        "type": "String"
+      }
+    }
+  },
+  "rtTesterNote": "Uses the settings on screen, saved or not.",
+  "@rtTesterNote": {
+    "description": "Routing settings: rtTesterNote"
+  },
+  "rtReasonAds": "“Block advertisements” is on and this is an ad site.",
+  "@rtReasonAds": {
+    "description": "Routing settings: rtReasonAds"
+  },
+  "rtReasonAdult": "“Block adult sites” is on and this is an adult site.",
+  "@rtReasonAdult": {
+    "description": "Routing settings: rtReasonAdult"
+  },
+  "rtReasonBlockList": "It is in your “Blocked” list.",
+  "@rtReasonBlockList": {
+    "description": "Routing settings: rtReasonBlockList"
+  },
+  "rtReasonDirectList": "It is in your “Direct” list.",
+  "@rtReasonDirectList": {
+    "description": "Routing settings: rtReasonDirectList"
+  },
+  "rtReasonVpnList": "It is in your “Through VPN” list.",
+  "@rtReasonVpnList": {
+    "description": "Routing settings: rtReasonVpnList"
+  },
+  "rtReasonCountry": "A country or service rule of yours.",
+  "@rtReasonCountry": {
+    "description": "Routing settings: rtReasonCountry"
+  },
+  "rtReasonSelectedOnly": "“Only what I choose” is on and no rule names it.",
+  "@rtReasonSelectedOnly": {
+    "description": "Routing settings: rtReasonSelectedOnly"
+  },
+  "rtReasonLan": "It is on your local network.",
+  "@rtReasonLan": {
+    "description": "Routing settings: rtReasonLan"
+  },
+  "rtReasonLocalCountry": "It is in the country whose sites go direct.",
+  "@rtReasonLocalCountry": {
+    "description": "Routing settings: rtReasonLocalCountry"
+  },
+  "rtReasonDefault": "No rule names it, so it goes through the VPN.",
+  "@rtReasonDefault": {
+    "description": "Routing settings: rtReasonDefault"
+  },
+  "rtSummaryAll": "Everything through VPN",
+  "@rtSummaryAll": {
+    "description": "Routing settings: rtSummaryAll"
+  },
+  "rtSummaryLocal": "{country} sites direct",
+  "@rtSummaryLocal": {
+    "description": "Routing settings: rtSummaryLocal",
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "rtSummarySelected": "Only selected through VPN",
+  "@rtSummarySelected": {
+    "description": "Routing settings: rtSummarySelected"
+  },
+  "rtSummaryAppsDirect": "{count, plural, one{1 app direct} other{{count} apps direct}}",
+  "@rtSummaryAppsDirect": {
+    "description": "Routing settings: rtSummaryAppsDirect",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rtSummaryAds": "Ads blocked",
+  "@rtSummaryAds": {
+    "description": "Routing settings: rtSummaryAds"
+  },
+  "rtFixTitle": "Change where it goes",
+  "@rtFixTitle": {
+    "description": "Routing settings, route tester: rtFixTitle"
+  },
+  "rtFixDirect": "Send this site direct",
+  "@rtFixDirect": {
+    "description": "Routing settings, route tester: rtFixDirect"
+  },
+  "rtFixVpn": "Send this site through the VPN",
+  "@rtFixVpn": {
+    "description": "Routing settings, route tester: rtFixVpn"
+  },
+  "rtFixBlock": "Block this site",
+  "@rtFixBlock": {
+    "description": "Routing settings, route tester: rtFixBlock"
+  },
+  "rtFixTurnOff": "Turn off the rule {rule}",
+  "@rtFixTurnOff": {
+    "description": "Routing settings, route tester: rtFixTurnOff",
+    "placeholders": {
+      "rule": {
+        "type": "String"
+      }
+    }
+  },
+  "rtFixDone": "Rule saved and tested again.",
+  "@rtFixDone": {
+    "description": "Routing settings, route tester: rtFixDone"
+  },
+  "rtAddressCountry": "Address: {ip} · {country}",
+  "@rtAddressCountry": {
+    "description": "Routing settings, route tester: rtAddressCountry",
+    "placeholders": {
+      "ip": {
+        "type": "String"
+      },
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "rtAddressOnly": "Address: {ip}",
+  "@rtAddressOnly": {
+    "description": "Routing settings, route tester: rtAddressOnly",
+    "placeholders": {
+      "ip": {
+        "type": "String"
+      }
+    }
+  },
+  "rtAddressNotFound": "Couldn't find this site's address.",
+  "@rtAddressNotFound": {
+    "description": "Routing settings, route tester: rtAddressNotFound"
+  },
+  "rtAsIsHint": "Domain matching is set to “Domain only”, so this site's address isn't checked. By its address alone the result would be: {verdict}.",
+  "@rtAsIsHint": {
+    "description": "Routing settings, route tester: rtAsIsHint",
+    "placeholders": {
+      "verdict": {
+        "type": "String"
+      }
+    }
+  },
+  "rtTorrent": "Torrents",
+  "@rtTorrent": {
+    "description": "Routing settings, torrent row: rtTorrent"
+  },
+  "rtTorrentDirectHint": "Torrents skip the VPN: faster, and they don't use your VPN data. Other peers see your own IP address.",
+  "@rtTorrentDirectHint": {
+    "description": "Routing settings, torrent row: rtTorrentDirectHint"
+  },
+  "rtTorrentBlockHint": "Torrents are stopped. Encrypted torrent connections may still get through.",
+  "@rtTorrentBlockHint": {
+    "description": "Routing settings, torrent row: rtTorrentBlockHint"
+  },
+  "rtTorrentVpnHint": "Torrents go through the VPN like everything else. This is slower and uses your VPN data.",
+  "@rtTorrentVpnHint": {
+    "description": "Routing settings, torrent row: rtTorrentVpnHint"
+  },
+  "rtTorrentNeedsSniffing": "Torrents are recognized only with “{setting}” on, in {section}. It's off, so torrents still go through the VPN.",
+  "@rtTorrentNeedsSniffing": {
+    "description": "Routing settings, torrent row: sniffing is off. setting = the sniffing switch's name, section = the settings section it is in.",
+    "placeholders": {
+      "setting": {
+        "type": "String"
+      },
+      "section": {
+        "type": "String"
+      }
+    }
+  },
+  "vaultSetupCloudNote": "Cloud sync needs a vault: your configs, rules and settings are encrypted with this passphrase before they leave this device. Without one, nothing is synced.",
+  "settingsCloudTitle": "Settings in the cloud",
+  "settingsCloudBody": "Saved encrypted with your vault passphrase. Settings are replaced as a whole; the lists are merged with your other devices, so nothing added elsewhere is lost, and after the first save they keep syncing on their own. Press Save on the settings screen first: only saved settings are sent.",
+  "settingsCloudNone": "Nothing saved in the cloud yet.",
+  "settingsCloudLastSaved": "Last saved from {device} on {date}",
+  "@settingsCloudLastSaved": {"placeholders": {"device": {"type": "String"}, "date": {"type": "String"}}},
+  "settingsCloudSave": "Save to cloud",
+  "settingsCloudRestore": "Restore from cloud",
+  "settingsCloudSaveConfirm": "Replace the settings saved in the cloud with this device's, and sync the lists?",
+  "settingsCloudRestoreConfirm": "Replace this device's settings with the ones in the cloud, and sync the lists? Settings take effect on your next connection.",
+  "settingsCloudSaved": "Saved to the cloud",
+  "settingsCloudRestored": "Restored from the cloud. Reconnect for the settings to take effect.",
+  "settingsCloudEmpty": "There is nothing saved in the cloud.",
+  "settingsCloudFailed": "Couldn't reach the cloud. Try again.",
+  "settingsCloudTooLarge": "One of these lists is too large to save in the cloud.",
+  "settingsOfferTitle": "Use your saved settings?",
+  "settingsOfferBody": "Your account has settings saved from {device}. Use them on this device?",
+  "@settingsOfferBody": {"placeholders": {"device": {"type": "String"}}},
+  "settingsOfferUse": "Use them",
+  "settingsOfferKeep": "Keep current",
+  "cloudSyncTooLarge": "This list is too large to sync. Without Pro, each synced list can be up to {limitKb} KB.",
+  "@cloudSyncTooLarge": {"placeholders": {"limitKb": {"type": "int"}}},
+  "settingsCloudIncludes": "Includes: connection settings, the Site Checker list, routing rules and app routing (Android). Configs and subscriptions are backed up separately.",
+  "rtDetectNoAgent": "v4freedom can't see which program opens a connection right now, so app rules don't apply and everything goes through the VPN.",
+  "rtDetectOthers": "Programs of other accounts on this computer can't be identified, so they stay in the VPN. With your permission v4freedom can identify them too.",
+  "rtDetectAllow": "Allow",
+  "rtDetectDialogTitle": "Identify programs of every account?",
+  "rtDetectDialogBody": "A small helper will start with the system and tell v4freedom which program opens each connection, for every account on this computer. It only reads which program a connection belongs to: it has no network access and can't change other programs. Your administrator password is needed. You can turn it off here at any time.",
+  "rtDetectHelperOn": "Programs of every account on this computer are identified.",
+  "rtDetectTurnOff": "Turn off",
+  "rtDetectHelperAdded": "Programs of every account are identified now.",
+  "rtDetectHelperRemoved": "The helper was removed.",
+  "rtDetectHelperFailed": "That didn't work. Try again, or check the administrator password.",
+  "warpSettingsTitle": "WARP",
+  "warpServersThroughWarp": "Reach my own servers through WARP",
+  "warpServersThroughWarpHint": "Cloudflare stands between this network and your server. A server that cannot be reached this way connects as usual.",
+  "warpStatusNone": "This device has no WARP identity yet. One is registered on the first connection.",
+  "warpStatusDevices": "WARP identity: {count} registered device(s), {plan}",
+  "@warpStatusDevices": {"placeholders": {"count": {"type": "int"}, "plan": {"type": "String"}}},
+  "warpForgetNetworks": "Forget what WARP learned about networks",
+  "warpForgetNetworksDone": "Forgotten. The next connection searches again.",
+  "warpResetIdentity": "Reset the WARP identity",
+  "warpResetIdentityConfirm": "The device's WARP registration is deleted and a new one is made on the next connection. A WARP+ licence must be entered again.",
+  "warpResetIdentityDone": "The WARP identity was reset.",
+  "warpEngineUnavailable": "The WARP engine did not answer.",
+  "warpTestNow": "Test WARP on this network",
+  "warpTestRunning": "Looking for a WARP tunnel… {stage}",
+  "@warpTestRunning": {"placeholders": {"stage": {"type": "String"}}},
+  "warpTestResult": "WARP test",
+  "warpLastTunnel": "Last tunnel: {summary}",
+  "@warpLastTunnel": {"placeholders": {"summary": {"type": "String"}}},
+  "exitCountry": "Exit country",
+  "exitCountryAny": "Any country",
+  "connectionSettings": "Connection settings",
+  "psiphonTestNeedsDisconnect": "Disconnect first: Psiphon can be tested only while no connection is running.",
+  "chainTitle": "Chain",
+  "chainIntro": "Add a layer before or after the server you connect to. Everything here is off by default, and with it off your connection is exactly what it always was.",
+  "chainLayerOff": "Off",
+  "chainStatusUnblocker": "Unblocker: {layer}",
+  "@chainStatusUnblocker": {"placeholders": {"layer": {"type": "String"}}},
+  "chainStatusSecurity": "Extra security: {layer}",
+  "@chainStatusSecurity": {"placeholders": {"layer": {"type": "String"}}},
+  "chainRouteDevice": "Your device",
+  "chainRouteServer": "Your server",
+  "chainRouteInternet": "Internet",
+  "chainExitBadge": "The stop marked green is the address websites see.",
+  "chainUnblockerTitle": "Unblocker",
+  "chainUnblockerHint": "Stands between your network and your server. Your network sees only the unblocker, so a server that is blocked here can still be reached. Websites still see your server's address.",
+  "chainSecurityTitle": "Extra security",
+  "chainSecurityHint": "Stands after your server. Your server carries your traffic but cannot see what is in it or where it goes, and websites see this layer's address instead of your server's.",
+  "chainUnblockerFallback": "If the unblocker cannot start, your server connects the usual way.",
+  "chainSecurityStrict": "If extra security cannot start, the connection is not made, so you are never connected without it.",
+  "chainPsiphonTcpHint": "Psiphon carries TCP only. Servers that use UDP (Hysteria2, TUIC and similar) connect without it.",
+  "chainSecurityWarpHint": "WARP as extra security works with servers that run on Xray and on sing-box.",
+  "chainWarpExitHint": "WARP leaves near the country your server is in: Cloudflare chooses the exit by where the tunnel comes from.",
+  "chainAppliesTitle": "Where it applies",
+  "chainAppliesHint": "Free servers and servers you added yourself. WARP, Psiphon, Firefox and Tor find their own way and are left as they are.",
+  "chainPremiumLocked": "Premium servers: not available for your account.",
+  "chainPremiumAllowed": "Premium servers: enabled for your account.",
+  "chainSpeedHint": "A layer is one more hop, so the connection can be slower.",
+  "chainReset": "Reset to default",
+  "chainResetDone": "The chain is off.",
+  "autoUnblockerTitle": "Automatic unblocker",
+  "autoUnblockerHint": "When a server connects but nothing opens, try it once more through WARP before giving up. Used only while the chain is off.",
+  "testsThroughWarpTitle": "Test blocked servers through WARP",
+  "testsThroughWarpHint": "On a network that blocks direct connections, servers that do not answer are tested once more through WARP, so the ones that work with the unblocker are found.",
+  "chainOpenSettings": "Chain",
+  "chainOpenSettingsHint": "Choose a layer before or after your server.",
+  "warpExitNotCountry": "Anywhere but {country}",
+  "@warpExitNotCountry": {"placeholders": {"country": {"type": "String"}}},
+  "warpExitHint": "Cloudflare chooses where WARP leaves, usually your own country. With a choice here WARP refuses a tunnel that leaves elsewhere and tries a tunnel inside a tunnel instead, which is slower and may not be found.",
+  "warpStatusTitle": "WARP status",
+  "warpStatusOpenHint": "What works on this network, and a way to search again.",
+  "warpStatusNetworks": "What WARP learned",
+  "warpStatusNothingLearned": "Nothing yet. WARP learns a network the first time it is used on it.",
+  "warpStatusTunnel": "Tunnel",
+  "warpStatusTransport": "Transport",
+  "warpStatusNoise": "Noise",
+  "warpStatusEndpoints": "Remembered addresses",
+  "warpStatusRoute": "The app's own route",
+  "warpStatusRouteHint": "The app sends its own requests (server lists, sign-in, updates) through WARP when this network blocks them. Your traffic never uses it.",
+  "warpStatusRouteOn": "Running",
+  "warpStatusRouteOff": "Not needed right now",
+  "warpStatusLastTunnel": "Last tunnel",
+  "warpStatusExit": "Exit",
+  "warpStatusSearchAgain": "Search again",
+  "warpStatusSearchAgainHint": "Forgets what was learned and looks for a working tunnel from scratch.",
+  "warpStatusSearching": "Searching…",
+  "warpStatusFound": "A working tunnel was found.",
+  "warpStatusNotFound": "No working tunnel was found on this network.",
+  "cleanAddressAction": "Find a clean address",
+  "cleanAddressTitle": "Clean Cloudflare address",
+  "cleanAddressHint": "For a server behind Cloudflare. The app looks for Cloudflare addresses that open on this network. Choose one and the server is reached there; its name ({host}) stays as it is.",
+  "@cleanAddressHint": {"placeholders": {"host": {"type": "String"}}},
+  "cleanAddressSearching": "Looking for addresses that open here…",
+  "cleanAddressNone": "No address answered. This network may close them all, or the server is not behind Cloudflare.",
+  "cleanAddressChoose": "Addresses that opened, fastest first",
+  "cleanAddressItem": "{ip} · {ms} ms",
+  "@cleanAddressItem": {"placeholders": {"ip": {"type": "String"}, "ms": {"type": "String"}}},
+  "cleanAddressApplied": "The server now uses {ip}.",
+  "@cleanAddressApplied": {"placeholders": {"ip": {"type": "String"}}},
+  "cleanAddressNeedsDisconnect": "Disconnect first: the search has to see this network, not the VPN.",
+  "cleanAddressTaken": "Another server of yours already uses this address.",
+  "chainBothLayersHint": "Both layers can be on together, except Psiphon in both places. Two layers are slower and use more battery.",
+  "chainPremiumUnblockerOnly": "Premium servers: only the unblocker is enabled for your account.",
+  "chainPremiumSecurityOnly": "Premium servers: only extra security is enabled for your account.",
+  "quickSetupSelectProtocols": "Choose the protocols to create. The first enabled one is the primary.",
+  "quickSetupStart": "Set up",
+  "quickSetupPrimary": "Primary",
+  "quickSetupPort": "Port {port}",
+  "@quickSetupPort": {
+    "placeholders": {
+      "port": {
+        "type": "String"
+      }
+    }
+  },
+  "quickSetupChangePort": "Port",
+  "quickSetupInvalidPort": "Enter a port from 1 to 65535",
+  "quickSetupPortInUse": "This port is already in use",
+  "quickSetupWarnRealityPort": "Reality on a port other than 443 makes an IP block more likely.",
+  "quickSetupWarnRandomTraffic": "Random-looking traffic is easier to detect, and a flagged IP affects the other protocols on this server too.",
+  "quickSetupWarnDeprecated": "Deprecated in Xray: no forward secrecy. Prefer VLESS.",
+  "quickSetupWarnUdp": "Uses UDP, which some networks throttle heavily. Also open this port in your provider's firewall.",
+  "quickSetupCreatingProfile": "Creating the config profile…",
+  "quickSetupPreparingNode": "Restarting the node and waiting for it to be ready…",
+  "quickSetupOpeningPorts": "Opening ports on the server…",
+  "quickSetupNoNode": "The panel has no node. Reinstall the panel, then try again.",
+  "connectFailChainUnblocker": "The unblocker ({layer}) did not work with this server: it connected, but nothing got through. Try another server, or turn the unblocker off in Chain.",
+  "@connectFailChainUnblocker": {"placeholders": {"layer": {"type": "String"}}},
+  "connectFailChainSecurity": "Extra security ({layer}) did not work over this server: it connected, but nothing got through. Try another server, or change extra security in Chain.",
+  "@connectFailChainSecurity": {"placeholders": {"layer": {"type": "String"}}},
+  "connectFailChainBoth": "The chain did not work with this server: with the unblocker ({unblocker}) and extra security ({security}) it connected, but nothing got through. Try another server, or turn one of the two off in Chain.",
+  "@connectFailChainBoth": {"placeholders": {"unblocker": {"type": "String"}, "security": {"type": "String"}}},
+  "connectFailChainSecuritySetup": "Extra security ({layer}) could not be set up over this server, so the connection was not made. Try another server, or change extra security in Chain.",
+  "@connectFailChainSecuritySetup": {"placeholders": {"layer": {"type": "String"}}},
+  "chainSaved": "Chain settings saved.",
+  "connectFailFirefoxWarp": "Firefox connected through WARP, but nothing got through on this network. Try another Firefox location, or another network."
+}
