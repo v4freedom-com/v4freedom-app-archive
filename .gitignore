@@ -1,0 +1,10 @@
+# Builds are attached to the GitHub Release of each version (make tag), not committed.
+*.apk
+*.dmg
+*.pkg
+*.exe
+*.msix
+*.deb
+*.rpm
+*.AppImage
+.DS_Store
